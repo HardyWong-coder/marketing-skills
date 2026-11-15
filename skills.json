@@ -6,12 +6,12 @@
     "stars_snapshot": "2026-11-15",
     "notes": "Descriptions are inferred from skill folder names and are pending manual review — every entry has status 'unverified'. 'stars' and 'license' refer to the SOURCE REPOSITORY, not to individual skills. Entries from unlicensed (null) repositories are excluded from promotion until upstream licenses are clarified.",
     "counts": {
-      "skills": 227,
+      "skills": 238,
       "sources": 16,
       "categories": 11,
-      "verified": 15
+      "verified": 23
     },
-    "verification": "Entries with verified:true were manually checked against the upstream SKILL.md on the date in verified_at. Descriptions remain inferred (status unverified) otherwise."
+    "verification": "Entries with verified:true were manually checked against the upstream SKILL.md on the date in verified_at. Entries from unlicensed sources (ILY, RYZE) never get verified:true until upstream licenses land."
   },
   "sources": {
     "MKT": {
@@ -82,7 +82,8 @@
       "url": "https://github.com/onvoyage-ai/gtm-engineer-skills",
       "stars": 1362,
       "license": "MIT",
-      "upstream_skills": 1
+      "upstream_skills": 12,
+      "note": "Collection of 12 skills as root-level folders (verified 2026-11-15)"
     },
     "GEO2": {
       "repo": "Auriti-Labs/geo-optimizer-skill",
@@ -481,12 +482,26 @@
     {
       "id": "SEO/seo-audit",
       "category": "seo-technical",
-      "description": "Site SEO audit"
+      "description": "Crawls up to 500 pages, delegates to specialist subagents, produces 0-100 scored health report + prioritized plan; optional PDF",
+      "api": [
+        "google-api (optional)",
+        "dataforseo (optional)",
+        "playwright (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-backlinks",
       "category": "links-authority",
-      "description": "Backlink analysis"
+      "description": "Full backlink audit: anchor distribution, referring-domain quality, toxic-link/disavow, competitor gaps, 0-100 score",
+      "api": [
+        "dataforseo (optional)",
+        "moz/bing/keywords-everywhere (optional)",
+        "common-crawl"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-bing",
@@ -496,7 +511,13 @@
     {
       "id": "SEO/seo-cluster",
       "category": "keywords-serp",
-      "description": "Keyword clustering"
+      "description": "Expand a seed into 30-50 variants, cluster by SERP top-10 overlap into a hub-and-spoke plan with internal link matrix",
+      "api": [
+        "websearch",
+        "dataforseo (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-competitor-pages",
@@ -506,12 +527,23 @@
     {
       "id": "SEO/seo-content",
       "category": "content-blogging",
-      "description": "SEO content writing"
+      "description": "Audit content against E-E-A-T and the Who/How/Why test; scores expertise/trust/readability/GEO-readiness; strips AI watermarks",
+      "api": [
+        "dataforseo (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-content-brief",
       "category": "content-blogging",
-      "description": "Content brief generation"
+      "description": "Research-backed briefs: competitor scoring, per-section word counts, keyword placement, page-type templates",
+      "api": [
+        "dataforseo (optional)",
+        "ahrefs (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-dataforseo",
@@ -579,7 +611,12 @@
     {
       "id": "SEO/seo-page",
       "category": "seo-technical",
-      "description": "Single-page on-page SEO"
+      "description": "Single-URL audit via bundled Python scripts (on-page, content, metadata, schema, images); human judgment layered on findings",
+      "api": [
+        "dataforseo (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-plan",
@@ -597,7 +634,12 @@
     {
       "id": "SEO/seo-programmatic",
       "category": "content-blogging",
-      "description": "Programmatic SEO"
+      "description": "Plan and audit pSEO pages built from structured data; template design, URL patterns, canonical/sitemap strategy; quality gates vs thin content",
+      "api": [
+        "gsc (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-schema",
@@ -614,7 +656,9 @@
     {
       "id": "SEO/seo-sitemap",
       "category": "seo-technical",
-      "description": "XML sitemap generation and diagnosis"
+      "description": "Audit or generate XML sitemaps: 50k-URL/50MB limits, lastmod validity, deprecated tags per Google guidelines",
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-sxo",
@@ -779,9 +823,7 @@
       "description": "Blunt revenue-first SEO audit; ships fixes directly as a code PR plus a revenue-ordered roadmap",
       "api": [
         "ahrefs/dataforseo (optional)"
-      ],
-      "verified": true,
-      "verified_at": "2026-11-15"
+      ]
     },
     {
       "id": "ILY/seo/seo-title-optimization",
@@ -828,12 +870,16 @@
     {
       "id": "KM/keyword-discovery",
       "category": "keywords-serp",
-      "description": "Discover keyword opportunities"
+      "description": "Expand seed into long-tail families via autocomplete/PAA/related searches and competitor pages; outputs deduped candidate pool",
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "KM/keyword-mapping",
       "category": "keywords-serp",
-      "description": "Map keywords to pages"
+      "description": "Match keyword clusters to existing pages: reuse, improve, consolidate, or create; zero external API",
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "KM/keyword-opportunity",
@@ -908,9 +954,7 @@
       "description": "Builds a 30-50 prompt panel, scores brand mentions vs competitors in AI answers; outputs citation map + action list",
       "api": [
         "ryze-mcp (optional)"
-      ],
-      "verified": true,
-      "verified_at": "2026-11-15"
+      ]
     },
     {
       "id": "RYZE/anomaly-detection",
@@ -1347,11 +1391,6 @@
       "description": "GEO-first optimization: citability scoring, crawler analysis (whole repo)"
     },
     {
-      "id": "GTME/gtm-engineer-skills",
-      "category": "geo-aeo",
-      "description": "AEO/GEO scoring: 16 checks across 6 dimensions (whole repo)"
-    },
-    {
       "id": "GEO2/geo-optimizer-skill",
       "category": "geo-aeo",
       "description": "Detect AI citations in ChatGPT/Perplexity/Gemini/AIO; GeoReady engine (whole repo)"
@@ -1380,6 +1419,66 @@
       "id": "IG/instagram-skills",
       "category": "aso-social",
       "description": "Instagram captions, carousels, hashtag strategy (whole repo)"
+    },
+    {
+      "id": "GTME/audit-website-aeo",
+      "category": "geo-aeo",
+      "description": "AEO audit of a website"
+    },
+    {
+      "id": "GTME/improve-aeo-geo",
+      "category": "geo-aeo",
+      "description": "Improve AEO/GEO scores"
+    },
+    {
+      "id": "GTME/create-geo-charts",
+      "category": "geo-aeo",
+      "description": "Generate GEO charts/visuals"
+    },
+    {
+      "id": "GTME/geo-content-planning",
+      "category": "geo-aeo",
+      "description": "GEO content planning"
+    },
+    {
+      "id": "GTME/geo-content-research",
+      "category": "geo-aeo",
+      "description": "Research for GEO content"
+    },
+    {
+      "id": "GTME/write-seo-geo-content",
+      "category": "geo-aeo",
+      "description": "Write SEO/GEO content"
+    },
+    {
+      "id": "GTME/audit-content",
+      "category": "content-blogging",
+      "description": "Content audit"
+    },
+    {
+      "id": "GTME/build-backlinks",
+      "category": "links-authority",
+      "description": "Backlink building"
+    },
+    {
+      "id": "GTME/build-resource-pages",
+      "category": "links-authority",
+      "description": "Build linkable resource pages"
+    },
+    {
+      "id": "GTME/reddit-opportunity-research",
+      "category": "keywords-serp",
+      "description": "Reddit opportunity research"
+    },
+    {
+      "id": "GTME/research-keywords",
+      "category": "keywords-serp",
+      "description": "Keyword research"
+    },
+    {
+      "id": "GTME/research-brand",
+      "category": "strategy-growth",
+      "description": "Brand research"
     }
   ]
 }

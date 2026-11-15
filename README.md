@@ -49,7 +49,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [seo/domain-migration](https://github.com/Illyism/seo-skills/tree/main/seo/domain-migration) | Domain migration playbook |
 | [seo/internal-linking](https://github.com/Illyism/seo-skills/tree/main/seo/internal-linking) | Internal link optimization |
 | [seo/seo-autopilot](https://github.com/Illyism/seo-skills/tree/main/seo/seo-autopilot) | Ongoing automated SEO (TBC) |
-| [seo/seo-roast](https://github.com/Illyism/seo-skills/tree/main/seo/seo-roast) | ✅ Blunt revenue-first SEO audit; ships fixes directly as a code PR plus a revenue-ordered roadmap · needs ahrefs/dataforseo (optional) |
+| [seo/seo-roast](https://github.com/Illyism/seo-skills/tree/main/seo/seo-roast) | Blunt revenue-first SEO audit; ships fixes directly as a code PR plus a revenue-ordered roadmap · needs ahrefs/dataforseo (optional) |
 | [seo](https://github.com/kostja94/marketing-skills/tree/main/skills/seo) | SEO essentials |
 | [schema](https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema) | ✅ Write, validate and fix schema.org JSON-LD; markup must match visible content; flags retired rich-result types · needs rich-results-test, schema-validator, gsc |
 | [seo-audit](https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit) | ✅ Prioritized SEO audit: technical (crawl/index/CWV), on-page, content, international; evidence-based report · needs gsc, pagespeed |
@@ -60,33 +60,35 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [landing-page-audit-39](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/landing-page-audit-39) | Landing page audit (variant; possible duplicate) |
 | [seo](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo) | Core SEO skill |
 | [seo-agentic](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-agentic) | ✅ Audit whether AI browsing agents (ChatGPT browser, Gemini in Chrome, Comet) can use a site; llms.txt, robots policies, WebMCP · needs pagespeed-insights |
-| [seo-audit](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-audit) | Site SEO audit |
+| [seo-audit](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-audit) | ✅ Crawls up to 500 pages, delegates to specialist subagents, produces 0-100 scored health report + prioritized plan; optional PDF · needs google-api (optional), dataforseo (optional), playwright (optional) |
 | [seo-drift](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-drift) | TBC |
 | [seo-flow](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-flow) | TBC |
 | [seo-hreflang](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-hreflang) | Hreflang / international tagging |
 | [seo-images](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-images) | Image SEO (alt text, formats) |
-| [seo-page](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-page) | Single-page on-page SEO |
+| [seo-page](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-page) | ✅ Single-URL audit via bundled Python scripts (on-page, content, metadata, schema, images); human judgment layered on findings · needs dataforseo (optional) |
 | [seo-plan](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-plan) | SEO planning (TBC) |
 | [seo-schema](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-schema) | ✅ Detect, validate and generate Schema.org JSON-LD for a page; required properties, deprecated types, rich-result eligibility |
-| [seo-sitemap](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-sitemap) | XML sitemap generation and diagnosis |
+| [seo-sitemap](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-sitemap) | ✅ Audit or generate XML sitemaps: 50k-URL/50MB limits, lastmod validity, deprecated tags per Google guidelines |
 | [seo-sxo](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-sxo) | TBC |
 | [seo-technical](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-technical) | ✅ Automated technical audit of a URL across 9 categories (crawl/index/security/CWV/JS-render/IndexNow); scored, prioritized fixes · needs google-api (optional), dataforseo (optional) |
 
 ## 2. Keywords & SERP Data
 
-21 skills. ✅ = description verified against the upstream `SKILL.md`.
+23 skills. ✅ = description verified against the upstream `SKILL.md`.
 
 | Skill | Description |
 |-------|-------------|
 | [market-competitors](https://github.com/zubair-trabzada/ai-marketing-claude/tree/main/skills/market-competitors) | Competitive analysis |
+| [reddit-opportunity-research](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/reddit-opportunity-research) | Reddit opportunity research |
+| [research-keywords](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/research-keywords) | Keyword research |
 | [seo/ahrefs-research](https://github.com/Illyism/seo-skills/tree/main/seo/ahrefs-research) | Ahrefs data workflows · needs ahrefs |
 | [seo/dataforseo-serp](https://github.com/Illyism/seo-skills/tree/main/seo/dataforseo-serp) | SERP data via DataForSEO · needs dataforseo |
 | [seo/reddit-serp](https://github.com/Illyism/seo-skills/tree/main/seo/reddit-serp) | Reddit SERP presence analysis |
 | [seo/vs-and-alternatives](https://github.com/Illyism/seo-skills/tree/main/seo/vs-and-alternatives) | 'X vs Y / alternatives' pages |
 | [competitor-research](https://github.com/kostja94/marketing-skills/tree/main/skills/competitor-research) | Competitor research |
 | [keyword-clustering](https://github.com/kostja94/marketing-skills/tree/main/skills/keyword-clustering) | ✅ Cluster keywords by intent and task; decide which variants one focused page satisfies; hands off to keyword-opportunity/mapping |
-| [keyword-discovery](https://github.com/kostja94/marketing-skills/tree/main/skills/keyword-discovery) | Discover keyword opportunities |
-| [keyword-mapping](https://github.com/kostja94/marketing-skills/tree/main/skills/keyword-mapping) | Map keywords to pages |
+| [keyword-discovery](https://github.com/kostja94/marketing-skills/tree/main/skills/keyword-discovery) | ✅ Expand seed into long-tail families via autocomplete/PAA/related searches and competitor pages; outputs deduped candidate pool |
+| [keyword-mapping](https://github.com/kostja94/marketing-skills/tree/main/skills/keyword-mapping) | ✅ Match keyword clusters to existing pages: reuse, improve, consolidate, or create; zero external API |
 | [keyword-opportunity](https://github.com/kostja94/marketing-skills/tree/main/skills/keyword-opportunity) | Score keyword opportunity |
 | [keyword-research](https://github.com/kostja94/marketing-skills/tree/main/skills/keyword-research) | ✅ Orchestrates keyword research: discovery, intent clustering, opportunity assessment, page mapping; ends in a decision report |
 | [competitor-profiling](https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitor-profiling) | Profile competitors |
@@ -95,26 +97,31 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [competitor-teardown](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/competitor-teardown) | Competitor teardown |
 | [search-term-mining](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/search-term-mining) | Mine search-term reports |
 | [seo-bing](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-bing) | Bing-specific optimization |
-| [seo-cluster](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-cluster) | Keyword clustering |
+| [seo-cluster](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-cluster) | ✅ Expand a seed into 30-50 variants, cluster by SERP top-10 overlap into a hub-and-spoke plan with internal link matrix · needs websearch, dataforseo (optional) |
 | [seo-competitor-pages](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-competitor-pages) | Competitor page analysis |
 | [seo-dataforseo](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-dataforseo) | DataForSEO API workflows · needs dataforseo |
 | [seo-google](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-google) | Google-specific optimization |
 
 ## 3. GEO / AEO — AI Search Visibility
 
-14 skills. ✅ = description verified against the upstream `SKILL.md`.
+19 skills. ✅ = description verified against the upstream `SKILL.md`.
 
 | Skill | Description |
 |-------|-------------|
 | [geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude/tree/main/skills/geo-seo-claude) | GEO-first optimization: citability scoring, crawler analysis (whole repo) |
 | [geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill/tree/main/skills/geo-optimizer-skill) | Detect AI citations in ChatGPT/Perplexity/Gemini/AIO; GeoReady engine (whole repo) |
-| [gtm-engineer-skills](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/gtm-engineer-skills) | AEO/GEO scoring: 16 checks across 6 dimensions (whole repo) |
+| [audit-website-aeo](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/audit-website-aeo) | AEO audit of a website |
+| [create-geo-charts](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/create-geo-charts) | Generate GEO charts/visuals |
+| [geo-content-planning](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/geo-content-planning) | GEO content planning |
+| [geo-content-research](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/geo-content-research) | Research for GEO content |
+| [improve-aeo-geo](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/improve-aeo-geo) | Improve AEO/GEO scores |
+| [write-seo-geo-content](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/write-seo-geo-content) | Write SEO/GEO content |
 | [seo/ai-seo-report](https://github.com/Illyism/seo-skills/tree/main/seo/ai-seo-report) | AI SEO reporting |
 | [seo/aiseotracker](https://github.com/Illyism/seo-skills/tree/main/seo/aiseotracker) | Track AI search visibility |
 | [seo/block-ai-scrapers](https://github.com/Illyism/seo-skills/tree/main/seo/block-ai-scrapers) | Block/allow AI crawler policies |
 | [seo/proof-kb](https://github.com/Illyism/seo-skills/tree/main/seo/proof-kb) | Citable proof knowledge base |
 | [ai-seo](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo) | Optimize for AI search engines |
-| [ai-visibility-audit](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/ai-visibility-audit) | ✅ Builds a 30-50 prompt panel, scores brand mentions vs competitors in AI answers; outputs citation map + action list · needs ryze-mcp (optional) |
+| [ai-visibility-audit](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/ai-visibility-audit) | Builds a 30-50 prompt panel, scores brand mentions vs competitors in AI answers; outputs citation map + action list · needs ryze-mcp (optional) |
 | [brand-answer-monitoring](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/brand-answer-monitoring) | Monitor brand answers in AI search |
 | [citation-source-gap-finder](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/citation-source-gap-finder) | Find AI citation source gaps |
 | [content-aeo-optimizer](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/content-aeo-optimizer) | Optimize content for answer engines |
@@ -123,12 +130,13 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 
 ## 4. Content & Blogging
 
-24 skills. ✅ = description verified against the upstream `SKILL.md`.
+25 skills. ✅ = description verified against the upstream `SKILL.md`.
 
 | Skill | Description |
 |-------|-------------|
 | [claude-blog](https://github.com/AgriciDaniel/claude-blog/tree/main/skills/claude-blog) | Blog writing pipeline: research, draft, review gates (whole repo) |
 | [video](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/video) | Video marketing collection (coarse) |
+| [audit-content](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/audit-content) | Content audit |
 | [content/intro](https://github.com/Illyism/seo-skills/tree/main/content/intro) | Content fundamentals (TBC) |
 | [content/scribiz](https://github.com/Illyism/seo-skills/tree/main/content/scribiz) | TBC |
 | [content/seo-blog-images](https://github.com/Illyism/seo-skills/tree/main/content/seo-blog-images) | Blog images for SEO |
@@ -147,23 +155,25 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [content-repurposer](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/content-repurposer) | Repurpose content across platforms |
 | [programmatic-seo-builder](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/programmatic-seo-builder) | Build programmatic SEO pages |
 | [programmatic-seo-playbook](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/programmatic-seo-playbook) | Programmatic SEO playbook |
-| [seo-content](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-content) | SEO content writing |
-| [seo-content-brief](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-content-brief) | Content brief generation |
+| [seo-content](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-content) | ✅ Audit content against E-E-A-T and the Who/How/Why test; scores expertise/trust/readability/GEO-readiness; strips AI watermarks · needs dataforseo (optional) |
+| [seo-content-brief](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-content-brief) | ✅ Research-backed briefs: competitor scoring, per-section word counts, keyword placement, page-type templates · needs dataforseo (optional), ahrefs (optional) |
 | [seo-image-gen](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-image-gen) | Generate SEO-friendly images |
-| [seo-programmatic](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-programmatic) | Programmatic SEO |
+| [seo-programmatic](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-programmatic) | ✅ Plan and audit pSEO pages built from structured data; template design, URL patterns, canonical/sitemap strategy; quality gates vs thin content · needs gsc (optional) |
 
 ## 5. Link Building & Authority
 
-6 skills. ✅ = description verified against the upstream `SKILL.md`.
+8 skills. ✅ = description verified against the upstream `SKILL.md`.
 
 | Skill | Description |
 |-------|-------------|
+| [build-backlinks](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/build-backlinks) | Backlink building |
+| [build-resource-pages](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/build-resource-pages) | Build linkable resource pages |
 | [seo/directory-submissions](https://github.com/Illyism/seo-skills/tree/main/seo/directory-submissions) | Directory submissions |
 | [seo/honest-link-outreach](https://github.com/Illyism/seo-skills/tree/main/seo/honest-link-outreach) | White-hat link outreach |
 | [seo/linkdr](https://github.com/Illyism/seo-skills/tree/main/seo/linkdr) | Link tool (TBC) |
 | [directory-submissions](https://github.com/coreyhaines31/marketingskills/tree/main/skills/directory-submissions) | Submit site to directories for links |
 | [link-building](https://github.com/coreyhaines31/marketingskills/tree/main/skills/link-building) | ✅ Diagnose whether links are the ranking bottleneck; linkable assets, prospect qualification, spam-policy-safe outreach · needs seo-data (ahrefs/semrush/moz), prospecting (exa/firecrawl/hunter), gsc |
-| [seo-backlinks](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-backlinks) | Backlink analysis |
+| [seo-backlinks](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-backlinks) | ✅ Full backlink audit: anchor distribution, referring-domain quality, toxic-link/disavow, competitor gaps, 0-100 score · needs dataforseo (optional), moz/bing/keywords-everywhere (optional), common-crawl |
 
 ## 6. Copywriting & CRO
 
@@ -280,7 +290,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 
 ## 11. Strategy & Growth Frameworks
 
-53 skills. ✅ = description verified against the upstream `SKILL.md`.
+54 skills. ✅ = description verified against the upstream `SKILL.md`.
 
 | Skill | Description |
 |-------|-------------|
@@ -291,6 +301,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [entry](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/entry) | Collection entry point (coarse) |
 | [marketing](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/marketing) | Growth/GTM collection (coarse; sub-skills TBD) |
 | [shared](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/shared) | Shared helpers (coarse) |
+| [research-brand](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/research-brand) | Brand research |
 | [marketing/customer-journey](https://github.com/Illyism/seo-skills/tree/main/marketing/customer-journey) | Customer journey mapping |
 | [marketing/diff-marketing](https://github.com/Illyism/seo-skills/tree/main/marketing/diff-marketing) | Differentiated marketing (TBC) |
 | [channels](https://github.com/kostja94/marketing-skills/tree/main/skills/channels) | Channel strategy (TBC) |
@@ -339,6 +350,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [traction-eos](https://github.com/wondelai/skills/tree/main/traction-eos) | Traction / EOS operating framework |
 
 <!-- END:CATEGORIES -->
+
 
 
 
