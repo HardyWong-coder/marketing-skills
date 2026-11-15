@@ -6,10 +6,10 @@
     "stars_snapshot": "2026-11-15",
     "notes": "Descriptions are inferred from skill folder names and are pending manual review — every entry has status 'unverified'. 'stars' and 'license' refer to the SOURCE REPOSITORY, not to individual skills. Entries from unlicensed (null) repositories are excluded from promotion until upstream licenses are clarified.",
     "counts": {
-      "skills": 238,
+      "skills": 252,
       "sources": 16,
       "categories": 11,
-      "verified": 23
+      "verified": 34
     },
     "verification": "Entries with verified:true were manually checked against the upstream SKILL.md on the date in verified_at. Entries from unlicensed sources (ILY, RYZE) never get verified:true until upstream licenses land."
   },
@@ -75,7 +75,8 @@
       "url": "https://github.com/zubair-trabzada/geo-seo-claude",
       "stars": 11697,
       "license": "MIT",
-      "upstream_skills": 1
+      "upstream_skills": 15,
+      "note": "Collection of 15 geo-* skills under skills/ (structure verified 2026-11-15); white-label oriented (agency tooling)"
     },
     "GTME": {
       "repo": "onvoyage-ai/gtm-engineer-skills",
@@ -193,7 +194,13 @@
     {
       "id": "MKT/ai-seo",
       "category": "geo-aeo",
-      "description": "Optimize for AI search engines"
+      "description": "AI search advisor: content, structure, authority, bot access and third-party presence so assistants cite the brand",
+      "api": [
+        "semrush/ahrefs (optional)",
+        "ai-visibility-trackers (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "MKT/analytics",
@@ -243,7 +250,12 @@
     {
       "id": "MKT/content-strategy",
       "category": "content-blogging",
-      "description": "Content strategy planning"
+      "description": "Business/customer context into a prioritized content plan: pillars, topic clusters, searchable-vs-shareable mix, editorial calendar",
+      "api": [
+        "websearch"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "MKT/conversion-tracking",
@@ -273,7 +285,13 @@
     {
       "id": "MKT/directory-submissions",
       "category": "links-authority",
-      "description": "Submit site to directories for links"
+      "description": "Tiered submission playbook for startup/SaaS/AI/agent/review directories + Product Hunt prep; builds links and AI citations",
+      "api": [
+        "browser-or-computer-use",
+        "mcp-publisher-cli"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "MKT/emails",
@@ -506,7 +524,12 @@
     {
       "id": "SEO/seo-bing",
       "category": "keywords-serp",
-      "description": "Bing-specific optimization"
+      "description": "Bing Webmaster link data, property comparison, IndexNow submissions; Copilot cites from the Bing index",
+      "api": [
+        "bing-webmaster-api"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-cluster",
@@ -548,10 +571,12 @@
     {
       "id": "SEO/seo-dataforseo",
       "category": "keywords-serp",
-      "description": "DataForSEO API workflows",
+      "description": "Real-time SEO data via slash commands: SERP, keywords, backlinks, audits, AI visibility; built-in cost guardrails",
       "api": [
-        "dataforseo"
-      ]
+        "dataforseo (paid per call)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-drift",
@@ -566,7 +591,9 @@
     {
       "id": "SEO/seo-flow",
       "category": "seo-technical",
-      "description": "TBC"
+      "description": "Wraps the FLOW framework: 41 prompts across 5 stages (Find/Leverage/Optimize/Win/Local), loaded stage-by-stage per command",
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-geo",
@@ -581,12 +608,19 @@
     {
       "id": "SEO/seo-google",
       "category": "keywords-serp",
-      "description": "Google-specific optimization"
+      "description": "Pull real Google SEO data via CLI: CWV field metrics, indexation, GSC performance, GA4 organic, Indexing API, Keyword Planner",
+      "api": [
+        "google-cloud-credentials"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-hreflang",
       "category": "seo-technical",
-      "description": "Hreflang / international tagging"
+      "description": "Hreflang/international audit and generation: self-referencing, return tags, ISO codes; outputs HTML, headers or XML sitemap",
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-image-gen",
@@ -596,7 +630,12 @@
     {
       "id": "SEO/seo-images",
       "category": "seo-technical",
-      "description": "Image SEO (alt text, formats)"
+      "description": "Audit page images: alt text, formats, sizes, lazy loading, CLS; optional conversion/compression via local tools",
+      "api": [
+        "dataforseo (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-local",
@@ -621,7 +660,12 @@
     {
       "id": "SEO/seo-plan",
       "category": "seo-technical",
-      "description": "SEO planning (TBC)"
+      "description": "Strategic SEO plan: discovery, competitors, architecture, content strategy, phased roadmap; outputs SEO-STRATEGY.md + CONTENT-CALENDAR.md",
+      "api": [
+        "dataforseo (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-posthog",
@@ -1386,14 +1430,14 @@
       "description": "Video marketing collection (coarse)"
     },
     {
-      "id": "GEO1/geo-seo-claude",
-      "category": "geo-aeo",
-      "description": "GEO-first optimization: citability scoring, crawler analysis (whole repo)"
-    },
-    {
       "id": "GEO2/geo-optimizer-skill",
       "category": "geo-aeo",
-      "description": "Detect AI citations in ChatGPT/Perplexity/Gemini/AIO; GeoReady engine (whole repo)"
+      "description": "Python CLI `geo` (on PyPI): audits AI-search visibility 0-100, generates fixes for robots.txt, llms.txt, JSON-LD and citability; core needs no API keys",
+      "api": [
+        "llm/serp-key (optional, citations command only)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "ASEO/agentic-seo-skill",
@@ -1479,6 +1523,81 @@
       "id": "GTME/research-brand",
       "category": "strategy-growth",
       "description": "Brand research"
+    },
+    {
+      "id": "GEO1/geo-audit",
+      "category": "geo-aeo",
+      "description": "GEO audit"
+    },
+    {
+      "id": "GEO1/geo-brand-mentions",
+      "category": "geo-aeo",
+      "description": "Brand mention tracking in AI answers"
+    },
+    {
+      "id": "GEO1/geo-citability",
+      "category": "geo-aeo",
+      "description": "Citability scoring"
+    },
+    {
+      "id": "GEO1/geo-compare",
+      "category": "geo-aeo",
+      "description": "Compare GEO vs competitors"
+    },
+    {
+      "id": "GEO1/geo-content",
+      "category": "geo-aeo",
+      "description": "GEO content optimization"
+    },
+    {
+      "id": "GEO1/geo-crawlers",
+      "category": "geo-aeo",
+      "description": "AI crawler access management"
+    },
+    {
+      "id": "GEO1/geo-llmstxt",
+      "category": "geo-aeo",
+      "description": "llms.txt generation"
+    },
+    {
+      "id": "GEO1/geo-platform-optimizer",
+      "category": "geo-aeo",
+      "description": "Platform-specific GEO optimization"
+    },
+    {
+      "id": "GEO1/geo-schema",
+      "category": "geo-aeo",
+      "description": "Schema for GEO"
+    },
+    {
+      "id": "GEO1/geo-technical",
+      "category": "geo-aeo",
+      "description": "Technical GEO"
+    },
+    {
+      "id": "GEO1/geo-update",
+      "category": "geo-aeo",
+      "description": "GEO refresh/updates"
+    },
+    {
+      "id": "GEO1/geo-report",
+      "category": "analytics-reporting",
+      "description": "GEO report generation"
+    },
+    {
+      "id": "GEO1/geo-report-pdf",
+      "category": "analytics-reporting",
+      "description": "PDF GEO report"
+    },
+    {
+      "id": "GEO1/geo-proposal",
+      "category": "strategy-growth",
+      "description": "GEO client proposals"
+    },
+    {
+      "id": "GEO1/geo-prospect",
+      "category": "strategy-growth",
+      "description": "GEO prospecting"
     }
   ]
 }
