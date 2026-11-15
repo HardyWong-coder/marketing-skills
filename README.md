@@ -51,15 +51,15 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [seo/seo-autopilot](https://github.com/Illyism/seo-skills/tree/main/seo/seo-autopilot) | Ongoing automated SEO (TBC) |
 | [seo/seo-roast](https://github.com/Illyism/seo-skills/tree/main/seo/seo-roast) | ✅ Blunt revenue-first SEO audit; ships fixes directly as a code PR plus a revenue-ordered roadmap · needs ahrefs/dataforseo (optional) |
 | [seo](https://github.com/kostja94/marketing-skills/tree/main/skills/seo) | SEO essentials |
-| [schema](https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema) | Schema.org structured data |
+| [schema](https://github.com/coreyhaines31/marketingskills/tree/main/skills/schema) | ✅ Write, validate and fix schema.org JSON-LD; markup must match visible content; flags retired rich-result types · needs rich-results-test, schema-validator, gsc |
 | [seo-audit](https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit) | ✅ Prioritized SEO audit: technical (crawl/index/CWV), on-page, content, international; evidence-based report · needs gsc, pagespeed |
-| [site-architecture](https://github.com/coreyhaines31/marketingskills/tree/main/skills/site-architecture) | Site structure and information architecture |
+| [site-architecture](https://github.com/coreyhaines31/marketingskills/tree/main/skills/site-architecture) | ✅ IA consultant: page hierarchy, navigation, URL structure, internal linking; outputs ASCII/Mermaid sitemaps and URL maps |
 | [e2e-seo-assistant](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/e2e-seo-assistant) | End-to-end SEO assistant |
 | [keyword-cannibalization-check](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/keyword-cannibalization-check) | Keyword cannibalization check |
 | [landing-page-audit](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/landing-page-audit) | Landing page audit |
 | [landing-page-audit-39](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/landing-page-audit-39) | Landing page audit (variant; possible duplicate) |
 | [seo](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo) | Core SEO skill |
-| [seo-agentic](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-agentic) | Agent-readiness (llms.txt, WebMCP) |
+| [seo-agentic](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-agentic) | ✅ Audit whether AI browsing agents (ChatGPT browser, Gemini in Chrome, Comet) can use a site; llms.txt, robots policies, WebMCP · needs pagespeed-insights |
 | [seo-audit](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-audit) | Site SEO audit |
 | [seo-drift](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-drift) | TBC |
 | [seo-flow](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-flow) | TBC |
@@ -67,10 +67,10 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [seo-images](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-images) | Image SEO (alt text, formats) |
 | [seo-page](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-page) | Single-page on-page SEO |
 | [seo-plan](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-plan) | SEO planning (TBC) |
-| [seo-schema](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-schema) | Structured data |
+| [seo-schema](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-schema) | ✅ Detect, validate and generate Schema.org JSON-LD for a page; required properties, deprecated types, rich-result eligibility |
 | [seo-sitemap](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-sitemap) | XML sitemap generation and diagnosis |
 | [seo-sxo](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-sxo) | TBC |
-| [seo-technical](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-technical) | Technical SEO (crawl, index, render) |
+| [seo-technical](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-technical) | ✅ Automated technical audit of a URL across 9 categories (crawl/index/security/CWV/JS-render/IndexNow); scored, prioritized fixes · needs google-api (optional), dataforseo (optional) |
 
 ## 2. Keywords & SERP Data
 
@@ -84,7 +84,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [seo/reddit-serp](https://github.com/Illyism/seo-skills/tree/main/seo/reddit-serp) | Reddit SERP presence analysis |
 | [seo/vs-and-alternatives](https://github.com/Illyism/seo-skills/tree/main/seo/vs-and-alternatives) | 'X vs Y / alternatives' pages |
 | [competitor-research](https://github.com/kostja94/marketing-skills/tree/main/skills/competitor-research) | Competitor research |
-| [keyword-clustering](https://github.com/kostja94/marketing-skills/tree/main/skills/keyword-clustering) | Cluster keywords by intent |
+| [keyword-clustering](https://github.com/kostja94/marketing-skills/tree/main/skills/keyword-clustering) | ✅ Cluster keywords by intent and task; decide which variants one focused page satisfies; hands off to keyword-opportunity/mapping |
 | [keyword-discovery](https://github.com/kostja94/marketing-skills/tree/main/skills/keyword-discovery) | Discover keyword opportunities |
 | [keyword-mapping](https://github.com/kostja94/marketing-skills/tree/main/skills/keyword-mapping) | Map keywords to pages |
 | [keyword-opportunity](https://github.com/kostja94/marketing-skills/tree/main/skills/keyword-opportunity) | Score keyword opportunity |
@@ -142,7 +142,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [pages](https://github.com/kostja94/marketing-skills/tree/main/skills/pages) | Page-type content (TBC) |
 | [content-strategy](https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy) | Content strategy planning |
 | [image](https://github.com/coreyhaines31/marketingskills/tree/main/skills/image) | Marketing image production (TBC) |
-| [programmatic-seo](https://github.com/coreyhaines31/marketingskills/tree/main/skills/programmatic-seo) | Programmatic SEO page generation |
+| [programmatic-seo](https://github.com/coreyhaines31/marketingskills/tree/main/skills/programmatic-seo) | ✅ Plan, template and QC scaled pSEO pages (location/comparison/persona patterns); avoid thin-content penalties |
 | [video](https://github.com/coreyhaines31/marketingskills/tree/main/skills/video) | Video marketing (TBC) |
 | [content-repurposer](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/content-repurposer) | Repurpose content across platforms |
 | [programmatic-seo-builder](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/programmatic-seo-builder) | Build programmatic SEO pages |
@@ -162,7 +162,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [seo/honest-link-outreach](https://github.com/Illyism/seo-skills/tree/main/seo/honest-link-outreach) | White-hat link outreach |
 | [seo/linkdr](https://github.com/Illyism/seo-skills/tree/main/seo/linkdr) | Link tool (TBC) |
 | [directory-submissions](https://github.com/coreyhaines31/marketingskills/tree/main/skills/directory-submissions) | Submit site to directories for links |
-| [link-building](https://github.com/coreyhaines31/marketingskills/tree/main/skills/link-building) | Link building campaigns |
+| [link-building](https://github.com/coreyhaines31/marketingskills/tree/main/skills/link-building) | ✅ Diagnose whether links are the ranking bottleneck; linkable assets, prospect qualification, spam-policy-safe outreach · needs seo-data (ahrefs/semrush/moz), prospecting (exa/firecrawl/hunter), gsc |
 | [seo-backlinks](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-backlinks) | Backlink analysis |
 
 ## 6. Copywriting & CRO
@@ -339,6 +339,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [traction-eos](https://github.com/wondelai/skills/tree/main/traction-eos) | Traction / EOS operating framework |
 
 <!-- END:CATEGORIES -->
+
 
 
 For suggested skill combinations that solve a complete marketing job, see

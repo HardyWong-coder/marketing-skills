@@ -9,7 +9,7 @@
       "skills": 227,
       "sources": 16,
       "categories": 11,
-      "verified": 7
+      "verified": 15
     },
     "verification": "Entries with verified:true were manually checked against the upstream SKILL.md on the date in verified_at. Descriptions remain inferred (status unverified) otherwise."
   },
@@ -312,7 +312,14 @@
     {
       "id": "MKT/link-building",
       "category": "links-authority",
-      "description": "Link building campaigns"
+      "description": "Diagnose whether links are the ranking bottleneck; linkable assets, prospect qualification, spam-policy-safe outreach",
+      "api": [
+        "seo-data (ahrefs/semrush/moz)",
+        "prospecting (exa/firecrawl/hunter)",
+        "gsc"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "MKT/marketing-council",
@@ -372,7 +379,9 @@
     {
       "id": "MKT/programmatic-seo",
       "category": "content-blogging",
-      "description": "Programmatic SEO page generation"
+      "description": "Plan, template and QC scaled pSEO pages (location/comparison/persona patterns); avoid thin-content penalties",
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "MKT/prospecting",
@@ -407,7 +416,14 @@
     {
       "id": "MKT/schema",
       "category": "seo-technical",
-      "description": "Schema.org structured data"
+      "description": "Write, validate and fix schema.org JSON-LD; markup must match visible content; flags retired rich-result types",
+      "api": [
+        "rich-results-test",
+        "schema-validator",
+        "gsc"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "MKT/seo-audit",
@@ -428,7 +444,9 @@
     {
       "id": "MKT/site-architecture",
       "category": "seo-technical",
-      "description": "Site structure and information architecture"
+      "description": "IA consultant: page hierarchy, navigation, URL structure, internal linking; outputs ASCII/Mermaid sitemaps and URL maps",
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "MKT/sms",
@@ -453,7 +471,12 @@
     {
       "id": "SEO/seo-agentic",
       "category": "seo-technical",
-      "description": "Agent-readiness (llms.txt, WebMCP)"
+      "description": "Audit whether AI browsing agents (ChatGPT browser, Gemini in Chrome, Comet) can use a site; llms.txt, robots policies, WebMCP",
+      "api": [
+        "pagespeed-insights"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-audit",
@@ -579,7 +602,9 @@
     {
       "id": "SEO/seo-schema",
       "category": "seo-technical",
-      "description": "Structured data"
+      "description": "Detect, validate and generate Schema.org JSON-LD for a page; required properties, deprecated types, rich-result eligibility",
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-shopify",
@@ -599,7 +624,13 @@
     {
       "id": "SEO/seo-technical",
       "category": "seo-technical",
-      "description": "Technical SEO (crawl, index, render)"
+      "description": "Automated technical audit of a URL across 9 categories (crawl/index/security/CWV/JS-render/IndexNow); scored, prioritized fixes",
+      "api": [
+        "google-api (optional)",
+        "dataforseo (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "ILY/content/intro",
@@ -790,7 +821,9 @@
     {
       "id": "KM/keyword-clustering",
       "category": "keywords-serp",
-      "description": "Cluster keywords by intent"
+      "description": "Cluster keywords by intent and task; decide which variants one focused page satisfies; hands off to keyword-opportunity/mapping",
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "KM/keyword-discovery",
