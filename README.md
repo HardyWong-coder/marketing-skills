@@ -61,7 +61,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [seo](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo) | Core SEO skill |
 | [seo-agentic](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-agentic) | ✅ Audit whether AI browsing agents (ChatGPT browser, Gemini in Chrome, Comet) can use a site; llms.txt, robots policies, WebMCP · needs pagespeed-insights |
 | [seo-audit](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-audit) | ✅ Crawls up to 500 pages, delegates to specialist subagents, produces 0-100 scored health report + prioritized plan; optional PDF · needs google-api (optional), dataforseo (optional), playwright (optional) |
-| [seo-drift](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-drift) | TBC |
+| [seo-drift](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-drift) | ✅ Version control for on-page SEO: snapshot elements to SQLite, diff future states with 17 severity-ranked rules to catch regressions · needs pagespeed-insights (optional) |
 | [seo-flow](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-flow) | ✅ Wraps the FLOW framework: 41 prompts across 5 stages (Find/Leverage/Optimize/Win/Local), loaded stage-by-stage per command |
 | [seo-hreflang](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-hreflang) | ✅ Hreflang/international audit and generation: self-referencing, return tags, ISO codes; outputs HTML, headers or XML sitemap |
 | [seo-images](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-images) | ✅ Audit page images: alt text, formats, sizes, lazy loading, CLS; optional conversion/compression via local tools · needs dataforseo (optional) |
@@ -69,7 +69,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [seo-plan](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-plan) | ✅ Strategic SEO plan: discovery, competitors, architecture, content strategy, phased roadmap; outputs SEO-STRATEGY.md + CONTENT-CALENDAR.md · needs dataforseo (optional) |
 | [seo-schema](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-schema) | ✅ Detect, validate and generate Schema.org JSON-LD for a page; required properties, deprecated types, rich-result eligibility |
 | [seo-sitemap](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-sitemap) | ✅ Audit or generate XML sitemaps: 50k-URL/50MB limits, lastmod validity, deprecated tags per Google guidelines |
-| [seo-sxo](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-sxo) | TBC |
+| [seo-sxo](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-sxo) | ✅ SXO analysis: diagnose whether the page is the right TYPE for its keyword versus what Google rewards; SERP-derived scoring and personas · needs websearch, dataforseo (optional) |
 | [seo-technical](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-technical) | ✅ Automated technical audit of a URL across 9 categories (crawl/index/security/CWV/JS-render/IndexNow); scored, prioritized fixes · needs google-api (optional), dataforseo (optional) |
 
 ## 2. Keywords & SERP Data
@@ -98,7 +98,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [search-term-mining](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/search-term-mining) | Mine search-term reports |
 | [seo-bing](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-bing) | ✅ Bing Webmaster link data, property comparison, IndexNow submissions; Copilot cites from the Bing index · needs bing-webmaster-api |
 | [seo-cluster](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-cluster) | ✅ Expand a seed into 30-50 variants, cluster by SERP top-10 overlap into a hub-and-spoke plan with internal link matrix · needs websearch, dataforseo (optional) |
-| [seo-competitor-pages](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-competitor-pages) | Competitor page analysis |
+| [seo-competitor-pages](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-competitor-pages) | ✅ Generate 'X vs Y' and alternatives pages: feature matrices plus matching Product/SoftwareApplication/ItemList schema · needs websearch (implied) |
 | [seo-dataforseo](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-dataforseo) | ✅ Real-time SEO data via slash commands: SERP, keywords, backlinks, audits, AI visibility; built-in cost guardrails · needs dataforseo (paid per call) |
 | [seo-google](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-google) | ✅ Pull real Google SEO data via CLI: CWV field metrics, indexation, GSC performance, GA4 organic, Indexing API, Keyword Planner · needs google-cloud-credentials |
 
@@ -136,7 +136,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [citation-source-gap-finder](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/citation-source-gap-finder) | Find AI citation source gaps |
 | [content-aeo-optimizer](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/content-aeo-optimizer) | Optimize content for answer engines |
 | [seo-geo](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-geo) | ✅ Audit a URL's citability for AI Overviews/ChatGPT/Perplexity/Claude; GEO-ANALYSIS.md report with readiness score · needs dataforseo (optional) |
-| [seo-posthog](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-posthog) | PostHog data for SEO analysis · needs posthog |
+| [seo-posthog](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-posthog) | ✅ Pull SEO analytics from your own PostHog via read-only HogQL through the official MCP; GA4 alternative or complement · needs posthog-mcp |
 
 ## 4. Content & Blogging
 
@@ -159,15 +159,15 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [content](https://github.com/kostja94/marketing-skills/tree/main/skills/content) | Content creation |
 | [pages](https://github.com/kostja94/marketing-skills/tree/main/skills/pages) | Page-type content (TBC) |
 | [content-strategy](https://github.com/coreyhaines31/marketingskills/tree/main/skills/content-strategy) | ✅ Business/customer context into a prioritized content plan: pillars, topic clusters, searchable-vs-shareable mix, editorial calendar · needs websearch |
-| [image](https://github.com/coreyhaines31/marketingskills/tree/main/skills/image) | Marketing image production (TBC) |
+| [image](https://github.com/coreyhaines31/marketingskills/tree/main/skills/image) | ✅ Marketing image production guide: choose AI generation vs Canva/Figma vs screenshots per asset; optimize with cwebp/ImageMagick · needs image-apis (gemini/flux/ideogram/openai) |
 | [programmatic-seo](https://github.com/coreyhaines31/marketingskills/tree/main/skills/programmatic-seo) | ✅ Plan, template and QC scaled pSEO pages (location/comparison/persona patterns); avoid thin-content penalties |
-| [video](https://github.com/coreyhaines31/marketingskills/tree/main/skills/video) | Video marketing (TBC) |
+| [video](https://github.com/coreyhaines31/marketingskills/tree/main/skills/video) | ✅ Marketing video guide: demos/explainers/social via Remotion frameworks, AI footage, avatars, repurposing workflows · needs video-apis (veo/runway/kling), heygen |
 | [content-repurposer](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/content-repurposer) | Repurpose content across platforms |
 | [programmatic-seo-builder](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/programmatic-seo-builder) | Build programmatic SEO pages |
 | [programmatic-seo-playbook](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/programmatic-seo-playbook) | Programmatic SEO playbook |
 | [seo-content](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-content) | ✅ Audit content against E-E-A-T and the Who/How/Why test; scores expertise/trust/readability/GEO-readiness; strips AI watermarks · needs dataforseo (optional) |
 | [seo-content-brief](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-content-brief) | ✅ Research-backed briefs: competitor scoring, per-section word counts, keyword placement, page-type templates · needs dataforseo (optional), ahrefs (optional) |
-| [seo-image-gen](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-image-gen) | Generate SEO-friendly images |
+| [seo-image-gen](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-image-gen) | ✅ Generate SEO images (OG, heroes, infographics, favicons) with per-use-case presets; then alt text, WebP, schema · needs nanobanana-mcp (gemini image api) |
 | [seo-programmatic](https://github.com/AgriciDaniel/claude-seo/tree/main/skills/seo-programmatic) | ✅ Plan and audit pSEO pages built from structured data; template design, URL patterns, canonical/sitemap strategy; quality gates vs thin content · needs gsc (optional) |
 
 ## 5. Link Building & Authority
@@ -364,6 +364,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [traction-eos](https://github.com/wondelai/skills/tree/main/traction-eos) | Traction / EOS operating framework |
 
 <!-- END:CATEGORIES -->
+
 
 
 

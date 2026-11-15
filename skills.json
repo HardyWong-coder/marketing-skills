@@ -9,7 +9,7 @@
       "skills": 252,
       "sources": 16,
       "categories": 11,
-      "verified": 34
+      "verified": 41
     },
     "verification": "Entries with verified:true were manually checked against the upstream SKILL.md on the date in verified_at. Entries from unlicensed sources (ILY, RYZE) never get verified:true until upstream licenses land."
   },
@@ -68,7 +68,8 @@
       "url": "https://github.com/gooseworks-ai/goose-skills",
       "stars": 1320,
       "license": "MIT",
-      "upstream_skills": 4
+      "upstream_skills": null,
+      "note": "Structured index skills-index.json (v1.4.0, 2026-10-25) enumerates the real set: playbooks/capabilities/composites across ads, social, lead-gen domains; 33+ active visible, 210 retired recorded. The 4 catalogued entries are coarse top-level dirs — full enumeration pending"
     },
     "GEO1": {
       "repo": "zubair-trabzada/geo-seo-claude",
@@ -311,7 +312,12 @@
     {
       "id": "MKT/image",
       "category": "content-blogging",
-      "description": "Marketing image production (TBC)"
+      "description": "Marketing image production guide: choose AI generation vs Canva/Figma vs screenshots per asset; optimize with cwebp/ImageMagick",
+      "api": [
+        "image-apis (gemini/flux/ideogram/openai)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "MKT/influencer-marketing",
@@ -480,7 +486,13 @@
     {
       "id": "MKT/video",
       "category": "content-blogging",
-      "description": "Video marketing (TBC)"
+      "description": "Marketing video guide: demos/explainers/social via Remotion frameworks, AI footage, avatars, repurposing workflows",
+      "api": [
+        "video-apis (veo/runway/kling)",
+        "heygen"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo",
@@ -545,7 +557,12 @@
     {
       "id": "SEO/seo-competitor-pages",
       "category": "keywords-serp",
-      "description": "Competitor page analysis"
+      "description": "Generate 'X vs Y' and alternatives pages: feature matrices plus matching Product/SoftwareApplication/ItemList schema",
+      "api": [
+        "websearch (implied)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-content",
@@ -581,7 +598,12 @@
     {
       "id": "SEO/seo-drift",
       "category": "seo-technical",
-      "description": "TBC"
+      "description": "Version control for on-page SEO: snapshot elements to SQLite, diff future states with 17 severity-ranked rules to catch regressions",
+      "api": [
+        "pagespeed-insights (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-ecommerce",
@@ -625,7 +647,12 @@
     {
       "id": "SEO/seo-image-gen",
       "category": "content-blogging",
-      "description": "Generate SEO-friendly images"
+      "description": "Generate SEO images (OG, heroes, infographics, favicons) with per-use-case presets; then alt text, WebP, schema",
+      "api": [
+        "nanobanana-mcp (gemini image api)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-images",
@@ -670,10 +697,12 @@
     {
       "id": "SEO/seo-posthog",
       "category": "geo-aeo",
-      "description": "PostHog data for SEO analysis",
+      "description": "Pull SEO analytics from your own PostHog via read-only HogQL through the official MCP; GA4 alternative or complement",
       "api": [
-        "posthog"
-      ]
+        "posthog-mcp"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-programmatic",
@@ -707,7 +736,13 @@
     {
       "id": "SEO/seo-sxo",
       "category": "seo-technical",
-      "description": "TBC"
+      "description": "SXO analysis: diagnose whether the page is the right TYPE for its keyword versus what Google rewards; SERP-derived scoring and personas",
+      "api": [
+        "websearch",
+        "dataforseo (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
     },
     {
       "id": "SEO/seo-technical",
