@@ -1,0 +1,1352 @@
+{
+  "meta": {
+    "name": "Grofaly Marketing & SEO Agent Skills Catalog",
+    "version": "0.1.0",
+    "updated": "2026-11-15",
+    "stars_snapshot": "2026-11-15",
+    "notes": "Descriptions are inferred from skill folder names and are pending manual review — every entry has status 'unverified'. 'stars' and 'license' refer to the SOURCE REPOSITORY, not to individual skills. Entries from unlicensed (null) repositories are excluded from promotion until upstream licenses are clarified.",
+    "counts": {
+      "skills": 227,
+      "sources": 16,
+      "categories": 11,
+      "verified": 7
+    },
+    "verification": "Entries with verified:true were manually checked against the upstream SKILL.md on the date in verified_at. Descriptions remain inferred (status unverified) otherwise."
+  },
+  "sources": {
+    "MKT": {
+      "repo": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "stars": 60474,
+      "license": "MIT",
+      "upstream_skills": 53
+    },
+    "SEO": {
+      "repo": "AgriciDaniel/claude-seo",
+      "url": "https://github.com/AgriciDaniel/claude-seo",
+      "stars": 29550,
+      "license": "MIT",
+      "upstream_skills": 29
+    },
+    "ILY": {
+      "repo": "Illyism/seo-skills",
+      "url": "https://github.com/Illyism/seo-skills",
+      "stars": 1253,
+      "license": null,
+      "upstream_skills": 30
+    },
+    "KM": {
+      "repo": "kostja94/marketing-skills",
+      "url": "https://github.com/kostja94/marketing-skills",
+      "stars": 1106,
+      "license": "MIT",
+      "upstream_skills": 15
+    },
+    "RYZE": {
+      "repo": "irinabuht12-oss/marketing-skills",
+      "url": "https://github.com/irinabuht12-oss/marketing-skills",
+      "stars": 7786,
+      "license": null,
+      "upstream_skills": 49
+    },
+    "AMC": {
+      "repo": "zubair-trabzada/ai-marketing-claude",
+      "url": "https://github.com/zubair-trabzada/ai-marketing-claude",
+      "stars": 2911,
+      "license": "MIT",
+      "upstream_skills": 14
+    },
+    "WDL": {
+      "repo": "wondelai/skills",
+      "url": "https://github.com/wondelai/skills",
+      "stars": 2704,
+      "license": "MIT",
+      "upstream_skills": 25
+    },
+    "GSE": {
+      "repo": "gooseworks-ai/goose-skills",
+      "url": "https://github.com/gooseworks-ai/goose-skills",
+      "stars": 1320,
+      "license": "MIT",
+      "upstream_skills": 4
+    },
+    "GEO1": {
+      "repo": "zubair-trabzada/geo-seo-claude",
+      "url": "https://github.com/zubair-trabzada/geo-seo-claude",
+      "stars": 11697,
+      "license": "MIT",
+      "upstream_skills": 1
+    },
+    "GTME": {
+      "repo": "onvoyage-ai/gtm-engineer-skills",
+      "url": "https://github.com/onvoyage-ai/gtm-engineer-skills",
+      "stars": 1362,
+      "license": "MIT",
+      "upstream_skills": 1
+    },
+    "GEO2": {
+      "repo": "Auriti-Labs/geo-optimizer-skill",
+      "url": "https://github.com/Auriti-Labs/geo-optimizer-skill",
+      "stars": 1327,
+      "license": "MIT",
+      "upstream_skills": 1
+    },
+    "ASEO": {
+      "repo": "Bhanunamikaze/Agentic-SEO-Skill",
+      "url": "https://github.com/Bhanunamikaze/Agentic-SEO-Skill",
+      "stars": 1057,
+      "license": "MIT",
+      "upstream_skills": 1
+    },
+    "FYSA": {
+      "repo": "leopard627/fire-your-seo-agency",
+      "url": "https://github.com/leopard627/fire-your-seo-agency",
+      "stars": 1009,
+      "license": "MIT",
+      "upstream_skills": 1
+    },
+    "BLOG": {
+      "repo": "AgriciDaniel/claude-blog",
+      "url": "https://github.com/AgriciDaniel/claude-blog",
+      "stars": 2755,
+      "license": "MIT",
+      "upstream_skills": 1
+    },
+    "ASO1": {
+      "repo": "appeeky/aso-skills",
+      "url": "https://github.com/appeeky/aso-skills",
+      "stars": 2299,
+      "license": "MIT",
+      "upstream_skills": 1
+    },
+    "IG": {
+      "repo": "sergebulaev/instagram-skills",
+      "url": "https://github.com/sergebulaev/instagram-skills",
+      "stars": 841,
+      "license": "MIT",
+      "upstream_skills": 1
+    }
+  },
+  "categories": {
+    "seo-technical": {
+      "name": "SEO Technical & Site Audits",
+      "tier": 1
+    },
+    "keywords-serp": {
+      "name": "Keywords & SERP Data",
+      "tier": 1
+    },
+    "geo-aeo": {
+      "name": "GEO / AEO — AI Search Visibility",
+      "tier": 1
+    },
+    "content-blogging": {
+      "name": "Content & Blogging",
+      "tier": 1
+    },
+    "links-authority": {
+      "name": "Link Building & Authority",
+      "tier": 1
+    },
+    "copy-cro": {
+      "name": "Copywriting & CRO",
+      "tier": 2
+    },
+    "local-ecommerce-intl": {
+      "name": "Local / E-commerce / International SEO",
+      "tier": 2
+    },
+    "aso-social": {
+      "name": "ASO, Social & Email",
+      "tier": 2
+    },
+    "analytics-reporting": {
+      "name": "Analytics & Reporting",
+      "tier": 2
+    },
+    "paid-ads": {
+      "name": "Paid Advertising",
+      "tier": 3
+    },
+    "strategy-growth": {
+      "name": "Strategy & Growth Frameworks",
+      "tier": 3
+    }
+  },
+  "skills": [
+    {
+      "id": "MKT/ab-testing",
+      "category": "copy-cro",
+      "description": "Plan and analyze A/B tests"
+    },
+    {
+      "id": "MKT/ad-creative",
+      "category": "paid-ads",
+      "description": "Ad creative development"
+    },
+    {
+      "id": "MKT/ads",
+      "category": "paid-ads",
+      "description": "General paid-ads workflow"
+    },
+    {
+      "id": "MKT/ai-seo",
+      "category": "geo-aeo",
+      "description": "Optimize for AI search engines"
+    },
+    {
+      "id": "MKT/analytics",
+      "category": "analytics-reporting",
+      "description": "Marketing analytics workflows"
+    },
+    {
+      "id": "MKT/aso",
+      "category": "aso-social",
+      "description": "App Store Optimization"
+    },
+    {
+      "id": "MKT/attribution",
+      "category": "paid-ads",
+      "description": "Attribution modeling"
+    },
+    {
+      "id": "MKT/churn-prevention",
+      "category": "strategy-growth",
+      "description": "Reduce customer churn"
+    },
+    {
+      "id": "MKT/co-marketing",
+      "category": "strategy-growth",
+      "description": "Partner co-marketing campaigns"
+    },
+    {
+      "id": "MKT/cold-email",
+      "category": "aso-social",
+      "description": "Cold outreach email sequences"
+    },
+    {
+      "id": "MKT/community-marketing",
+      "category": "aso-social",
+      "description": "Community-led growth"
+    },
+    {
+      "id": "MKT/competitor-profiling",
+      "category": "keywords-serp",
+      "description": "Profile competitors"
+    },
+    {
+      "id": "MKT/competitors",
+      "category": "keywords-serp",
+      "description": "Competitive analysis"
+    },
+    {
+      "id": "MKT/content-strategy",
+      "category": "content-blogging",
+      "description": "Content strategy planning"
+    },
+    {
+      "id": "MKT/conversion-tracking",
+      "category": "copy-cro",
+      "description": "Set up conversion tracking"
+    },
+    {
+      "id": "MKT/copy-editing",
+      "category": "copy-cro",
+      "description": "Edit and polish marketing copy"
+    },
+    {
+      "id": "MKT/copywriting",
+      "category": "copy-cro",
+      "description": "Marketing copywriting"
+    },
+    {
+      "id": "MKT/cro",
+      "category": "copy-cro",
+      "description": "Conversion rate optimization"
+    },
+    {
+      "id": "MKT/customer-research",
+      "category": "strategy-growth",
+      "description": "Customer interviews and research"
+    },
+    {
+      "id": "MKT/directory-submissions",
+      "category": "links-authority",
+      "description": "Submit site to directories for links"
+    },
+    {
+      "id": "MKT/emails",
+      "category": "aso-social",
+      "description": "Email marketing campaigns"
+    },
+    {
+      "id": "MKT/events",
+      "category": "strategy-growth",
+      "description": "Event marketing"
+    },
+    {
+      "id": "MKT/free-tools",
+      "category": "strategy-growth",
+      "description": "Build free tools as growth/SEO assets"
+    },
+    {
+      "id": "MKT/image",
+      "category": "content-blogging",
+      "description": "Marketing image production (TBC)"
+    },
+    {
+      "id": "MKT/influencer-marketing",
+      "category": "aso-social",
+      "description": "Influencer partnerships"
+    },
+    {
+      "id": "MKT/launch",
+      "category": "strategy-growth",
+      "description": "Product launch playbook"
+    },
+    {
+      "id": "MKT/lead-magnets",
+      "category": "strategy-growth",
+      "description": "Create lead magnets"
+    },
+    {
+      "id": "MKT/link-building",
+      "category": "links-authority",
+      "description": "Link building campaigns"
+    },
+    {
+      "id": "MKT/marketing-council",
+      "category": "strategy-growth",
+      "description": "Multi-agent marketing advisory board"
+    },
+    {
+      "id": "MKT/marketing-ideas",
+      "category": "strategy-growth",
+      "description": "Generate marketing ideas"
+    },
+    {
+      "id": "MKT/marketing-loops",
+      "category": "strategy-growth",
+      "description": "Design growth loops"
+    },
+    {
+      "id": "MKT/marketing-plan",
+      "category": "strategy-growth",
+      "description": "Full marketing plan"
+    },
+    {
+      "id": "MKT/marketing-psychology",
+      "category": "strategy-growth",
+      "description": "Persuasion psychology for marketing"
+    },
+    {
+      "id": "MKT/offers",
+      "category": "copy-cro",
+      "description": "Offer design"
+    },
+    {
+      "id": "MKT/onboarding",
+      "category": "copy-cro",
+      "description": "User onboarding optimization"
+    },
+    {
+      "id": "MKT/paywalls",
+      "category": "copy-cro",
+      "description": "Paywall strategy and copy"
+    },
+    {
+      "id": "MKT/popups",
+      "category": "copy-cro",
+      "description": "Popup and overlay optimization"
+    },
+    {
+      "id": "MKT/pricing",
+      "category": "copy-cro",
+      "description": "Pricing strategy"
+    },
+    {
+      "id": "MKT/product-marketing",
+      "category": "strategy-growth",
+      "description": "Product marketing (PMM)"
+    },
+    {
+      "id": "MKT/programmatic-seo",
+      "category": "content-blogging",
+      "description": "Programmatic SEO page generation"
+    },
+    {
+      "id": "MKT/prospecting",
+      "category": "strategy-growth",
+      "description": "Sales prospecting"
+    },
+    {
+      "id": "MKT/public-relations",
+      "category": "aso-social",
+      "description": "PR and press outreach"
+    },
+    {
+      "id": "MKT/referrals",
+      "category": "strategy-growth",
+      "description": "Referral program design"
+    },
+    {
+      "id": "MKT/reverse-engineer-marketing",
+      "category": "strategy-growth",
+      "description": "Reverse-engineer competitors' marketing"
+    },
+    {
+      "id": "MKT/revops",
+      "category": "strategy-growth",
+      "description": "Revenue operations"
+    },
+    {
+      "id": "MKT/sales-enablement",
+      "category": "strategy-growth",
+      "description": "Sales enablement materials"
+    },
+    {
+      "id": "MKT/schema",
+      "category": "seo-technical",
+      "description": "Schema.org structured data"
+    },
+    {
+      "id": "MKT/seo-audit",
+      "category": "seo-technical",
+      "description": "Prioritized SEO audit: technical (crawl/index/CWV), on-page, content, international; evidence-based report",
+      "api": [
+        "gsc",
+        "pagespeed"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
+    },
+    {
+      "id": "MKT/signup",
+      "category": "copy-cro",
+      "description": "Signup flow optimization"
+    },
+    {
+      "id": "MKT/site-architecture",
+      "category": "seo-technical",
+      "description": "Site structure and information architecture"
+    },
+    {
+      "id": "MKT/sms",
+      "category": "aso-social",
+      "description": "SMS marketing"
+    },
+    {
+      "id": "MKT/social",
+      "category": "aso-social",
+      "description": "Social media marketing"
+    },
+    {
+      "id": "MKT/video",
+      "category": "content-blogging",
+      "description": "Video marketing (TBC)"
+    },
+    {
+      "id": "SEO/seo",
+      "category": "seo-technical",
+      "description": "Core SEO skill"
+    },
+    {
+      "id": "SEO/seo-agentic",
+      "category": "seo-technical",
+      "description": "Agent-readiness (llms.txt, WebMCP)"
+    },
+    {
+      "id": "SEO/seo-audit",
+      "category": "seo-technical",
+      "description": "Site SEO audit"
+    },
+    {
+      "id": "SEO/seo-backlinks",
+      "category": "links-authority",
+      "description": "Backlink analysis"
+    },
+    {
+      "id": "SEO/seo-bing",
+      "category": "keywords-serp",
+      "description": "Bing-specific optimization"
+    },
+    {
+      "id": "SEO/seo-cluster",
+      "category": "keywords-serp",
+      "description": "Keyword clustering"
+    },
+    {
+      "id": "SEO/seo-competitor-pages",
+      "category": "keywords-serp",
+      "description": "Competitor page analysis"
+    },
+    {
+      "id": "SEO/seo-content",
+      "category": "content-blogging",
+      "description": "SEO content writing"
+    },
+    {
+      "id": "SEO/seo-content-brief",
+      "category": "content-blogging",
+      "description": "Content brief generation"
+    },
+    {
+      "id": "SEO/seo-dataforseo",
+      "category": "keywords-serp",
+      "description": "DataForSEO API workflows",
+      "api": [
+        "dataforseo"
+      ]
+    },
+    {
+      "id": "SEO/seo-drift",
+      "category": "seo-technical",
+      "description": "TBC"
+    },
+    {
+      "id": "SEO/seo-ecommerce",
+      "category": "local-ecommerce-intl",
+      "description": "E-commerce SEO"
+    },
+    {
+      "id": "SEO/seo-flow",
+      "category": "seo-technical",
+      "description": "TBC"
+    },
+    {
+      "id": "SEO/seo-geo",
+      "category": "geo-aeo",
+      "description": "Audit a URL's citability for AI Overviews/ChatGPT/Perplexity/Claude; GEO-ANALYSIS.md report with readiness score",
+      "api": [
+        "dataforseo (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
+    },
+    {
+      "id": "SEO/seo-google",
+      "category": "keywords-serp",
+      "description": "Google-specific optimization"
+    },
+    {
+      "id": "SEO/seo-hreflang",
+      "category": "seo-technical",
+      "description": "Hreflang / international tagging"
+    },
+    {
+      "id": "SEO/seo-image-gen",
+      "category": "content-blogging",
+      "description": "Generate SEO-friendly images"
+    },
+    {
+      "id": "SEO/seo-images",
+      "category": "seo-technical",
+      "description": "Image SEO (alt text, formats)"
+    },
+    {
+      "id": "SEO/seo-local",
+      "category": "local-ecommerce-intl",
+      "description": "Local SEO"
+    },
+    {
+      "id": "SEO/seo-maps",
+      "category": "local-ecommerce-intl",
+      "description": "Google Maps optimization"
+    },
+    {
+      "id": "SEO/seo-page",
+      "category": "seo-technical",
+      "description": "Single-page on-page SEO"
+    },
+    {
+      "id": "SEO/seo-plan",
+      "category": "seo-technical",
+      "description": "SEO planning (TBC)"
+    },
+    {
+      "id": "SEO/seo-posthog",
+      "category": "geo-aeo",
+      "description": "PostHog data for SEO analysis",
+      "api": [
+        "posthog"
+      ]
+    },
+    {
+      "id": "SEO/seo-programmatic",
+      "category": "content-blogging",
+      "description": "Programmatic SEO"
+    },
+    {
+      "id": "SEO/seo-schema",
+      "category": "seo-technical",
+      "description": "Structured data"
+    },
+    {
+      "id": "SEO/seo-shopify",
+      "category": "local-ecommerce-intl",
+      "description": "Shopify SEO"
+    },
+    {
+      "id": "SEO/seo-sitemap",
+      "category": "seo-technical",
+      "description": "XML sitemap generation and diagnosis"
+    },
+    {
+      "id": "SEO/seo-sxo",
+      "category": "seo-technical",
+      "description": "TBC"
+    },
+    {
+      "id": "SEO/seo-technical",
+      "category": "seo-technical",
+      "description": "Technical SEO (crawl, index, render)"
+    },
+    {
+      "id": "ILY/content/intro",
+      "category": "content-blogging",
+      "description": "Content fundamentals (TBC)"
+    },
+    {
+      "id": "ILY/content/scribiz",
+      "category": "content-blogging",
+      "description": "TBC"
+    },
+    {
+      "id": "ILY/content/seo-blog-images",
+      "category": "content-blogging",
+      "description": "Blog images for SEO"
+    },
+    {
+      "id": "ILY/content/unslop-seo",
+      "category": "content-blogging",
+      "description": "De-slop AI writing for SEO content"
+    },
+    {
+      "id": "ILY/content/youtube-seo",
+      "category": "content-blogging",
+      "description": "YouTube search optimization"
+    },
+    {
+      "id": "ILY/copywriting/blitz-copy",
+      "category": "copy-cro",
+      "description": "Fast-turnaround copy"
+    },
+    {
+      "id": "ILY/copywriting/understand-customers",
+      "category": "copy-cro",
+      "description": "Customer understanding for copy"
+    },
+    {
+      "id": "ILY/marketing/customer-journey",
+      "category": "strategy-growth",
+      "description": "Customer journey mapping"
+    },
+    {
+      "id": "ILY/marketing/diff-marketing",
+      "category": "strategy-growth",
+      "description": "Differentiated marketing (TBC)"
+    },
+    {
+      "id": "ILY/marketing/parasite-and-pr",
+      "category": "aso-social",
+      "description": "Parasite SEO and PR tactics"
+    },
+    {
+      "id": "ILY/seo/ahrefs-research",
+      "category": "keywords-serp",
+      "description": "Ahrefs data workflows",
+      "api": [
+        "ahrefs"
+      ]
+    },
+    {
+      "id": "ILY/seo/ai-seo-report",
+      "category": "geo-aeo",
+      "description": "AI SEO reporting"
+    },
+    {
+      "id": "ILY/seo/aiseotracker",
+      "category": "geo-aeo",
+      "description": "Track AI search visibility"
+    },
+    {
+      "id": "ILY/seo/awesome-tools",
+      "category": "seo-technical",
+      "description": "Curated SEO tooling list"
+    },
+    {
+      "id": "ILY/seo/blitz-seo",
+      "category": "seo-technical",
+      "description": "Rapid SEO sprint"
+    },
+    {
+      "id": "ILY/seo/block-ai-scrapers",
+      "category": "geo-aeo",
+      "description": "Block/allow AI crawler policies"
+    },
+    {
+      "id": "ILY/seo/blog-refresher",
+      "category": "content-blogging",
+      "description": "Refresh old blog posts"
+    },
+    {
+      "id": "ILY/seo/content-coverage",
+      "category": "content-blogging",
+      "description": "Topic coverage gap analysis"
+    },
+    {
+      "id": "ILY/seo/dataforseo-serp",
+      "category": "keywords-serp",
+      "description": "SERP data via DataForSEO",
+      "api": [
+        "dataforseo"
+      ]
+    },
+    {
+      "id": "ILY/seo/directory-submissions",
+      "category": "links-authority",
+      "description": "Directory submissions"
+    },
+    {
+      "id": "ILY/seo/domain-migration",
+      "category": "seo-technical",
+      "description": "Domain migration playbook"
+    },
+    {
+      "id": "ILY/seo/honest-link-outreach",
+      "category": "links-authority",
+      "description": "White-hat link outreach"
+    },
+    {
+      "id": "ILY/seo/internal-linking",
+      "category": "seo-technical",
+      "description": "Internal link optimization"
+    },
+    {
+      "id": "ILY/seo/linkdr",
+      "category": "links-authority",
+      "description": "Link tool (TBC)"
+    },
+    {
+      "id": "ILY/seo/proof-kb",
+      "category": "geo-aeo",
+      "description": "Citable proof knowledge base"
+    },
+    {
+      "id": "ILY/seo/reddit-serp",
+      "category": "keywords-serp",
+      "description": "Reddit SERP presence analysis"
+    },
+    {
+      "id": "ILY/seo/seo-autopilot",
+      "category": "seo-technical",
+      "description": "Ongoing automated SEO (TBC)"
+    },
+    {
+      "id": "ILY/seo/seo-roast",
+      "category": "seo-technical",
+      "description": "Blunt revenue-first SEO audit; ships fixes directly as a code PR plus a revenue-ordered roadmap",
+      "api": [
+        "ahrefs/dataforseo (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
+    },
+    {
+      "id": "ILY/seo/seo-title-optimization",
+      "category": "content-blogging",
+      "description": "Title tag optimization"
+    },
+    {
+      "id": "ILY/seo/vs-and-alternatives",
+      "category": "keywords-serp",
+      "description": "'X vs Y / alternatives' pages"
+    },
+    {
+      "id": "KM/analytics",
+      "category": "analytics-reporting",
+      "description": "Analytics workflows"
+    },
+    {
+      "id": "KM/channels",
+      "category": "strategy-growth",
+      "description": "Channel strategy (TBC)"
+    },
+    {
+      "id": "KM/competitor-research",
+      "category": "keywords-serp",
+      "description": "Competitor research"
+    },
+    {
+      "id": "KM/components",
+      "category": "content-blogging",
+      "description": "Page components (TBC)"
+    },
+    {
+      "id": "KM/content",
+      "category": "content-blogging",
+      "description": "Content creation"
+    },
+    {
+      "id": "KM/keyword-clustering",
+      "category": "keywords-serp",
+      "description": "Cluster keywords by intent"
+    },
+    {
+      "id": "KM/keyword-discovery",
+      "category": "keywords-serp",
+      "description": "Discover keyword opportunities"
+    },
+    {
+      "id": "KM/keyword-mapping",
+      "category": "keywords-serp",
+      "description": "Map keywords to pages"
+    },
+    {
+      "id": "KM/keyword-opportunity",
+      "category": "keywords-serp",
+      "description": "Score keyword opportunity"
+    },
+    {
+      "id": "KM/keyword-research",
+      "category": "keywords-serp",
+      "description": "Orchestrates keyword research: discovery, intent clustering, opportunity assessment, page mapping; ends in a decision report",
+      "verified": true,
+      "verified_at": "2026-11-15"
+    },
+    {
+      "id": "KM/pages",
+      "category": "content-blogging",
+      "description": "Page-type content (TBC)"
+    },
+    {
+      "id": "KM/paid-ads",
+      "category": "paid-ads",
+      "description": "Paid advertising"
+    },
+    {
+      "id": "KM/platforms",
+      "category": "strategy-growth",
+      "description": "Platform playbooks (TBC)"
+    },
+    {
+      "id": "KM/seo",
+      "category": "seo-technical",
+      "description": "SEO essentials"
+    },
+    {
+      "id": "KM/strategies",
+      "category": "strategy-growth",
+      "description": "Marketing strategies (TBC)"
+    },
+    {
+      "id": "RYZE/ab-test-analyzer",
+      "category": "copy-cro",
+      "description": "Analyze A/B test results"
+    },
+    {
+      "id": "RYZE/ab-test-setup-and-analysis",
+      "category": "copy-cro",
+      "description": "Set up and analyze A/B tests"
+    },
+    {
+      "id": "RYZE/account-structure-review",
+      "category": "paid-ads",
+      "description": "Ad account structure review"
+    },
+    {
+      "id": "RYZE/ad-copy-variant-generator",
+      "category": "paid-ads",
+      "description": "Generate ad copy variants"
+    },
+    {
+      "id": "RYZE/ad-extension-audit",
+      "category": "paid-ads",
+      "description": "Ad extensions audit"
+    },
+    {
+      "id": "RYZE/ad-spend-allocator",
+      "category": "paid-ads",
+      "description": "Allocate ad spend across channels"
+    },
+    {
+      "id": "RYZE/ai-visibility-audit",
+      "category": "geo-aeo",
+      "description": "Builds a 30-50 prompt panel, scores brand mentions vs competitors in AI answers; outputs citation map + action list",
+      "api": [
+        "ryze-mcp (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-15"
+    },
+    {
+      "id": "RYZE/anomaly-detection",
+      "category": "analytics-reporting",
+      "description": "Detect metric anomalies"
+    },
+    {
+      "id": "RYZE/attribution-model-comparison",
+      "category": "paid-ads",
+      "description": "Compare attribution models"
+    },
+    {
+      "id": "RYZE/audience-overlap-analysis",
+      "category": "paid-ads",
+      "description": "Audience overlap analysis"
+    },
+    {
+      "id": "RYZE/bid-strategy-recommendations",
+      "category": "paid-ads",
+      "description": "Bid strategy recommendations"
+    },
+    {
+      "id": "RYZE/brand-answer-monitoring",
+      "category": "geo-aeo",
+      "description": "Monitor brand answers in AI search"
+    },
+    {
+      "id": "RYZE/budget-scenario-planner",
+      "category": "paid-ads",
+      "description": "Budget scenario planning"
+    },
+    {
+      "id": "RYZE/campaign-naming-convention-builder",
+      "category": "paid-ads",
+      "description": "Campaign naming conventions"
+    },
+    {
+      "id": "RYZE/channel-mix-optimizer",
+      "category": "paid-ads",
+      "description": "Optimize channel mix"
+    },
+    {
+      "id": "RYZE/citation-source-gap-finder",
+      "category": "geo-aeo",
+      "description": "Find AI citation source gaps"
+    },
+    {
+      "id": "RYZE/client-report-narratives",
+      "category": "analytics-reporting",
+      "description": "Client report narratives"
+    },
+    {
+      "id": "RYZE/competitor-creative-analysis",
+      "category": "keywords-serp",
+      "description": "Analyze competitor ad creatives"
+    },
+    {
+      "id": "RYZE/competitor-teardown",
+      "category": "keywords-serp",
+      "description": "Competitor teardown"
+    },
+    {
+      "id": "RYZE/content-aeo-optimizer",
+      "category": "geo-aeo",
+      "description": "Optimize content for answer engines"
+    },
+    {
+      "id": "RYZE/content-repurposer",
+      "category": "content-blogging",
+      "description": "Repurpose content across platforms"
+    },
+    {
+      "id": "RYZE/conversion-path-analysis",
+      "category": "analytics-reporting",
+      "description": "Analyze conversion paths"
+    },
+    {
+      "id": "RYZE/cpa-diagnostics",
+      "category": "paid-ads",
+      "description": "Diagnose CPA issues"
+    },
+    {
+      "id": "RYZE/creative-fatigue-detection",
+      "category": "paid-ads",
+      "description": "Detect ad creative fatigue"
+    },
+    {
+      "id": "RYZE/day-hour-performance-breakdown",
+      "category": "analytics-reporting",
+      "description": "Day/hour performance splits"
+    },
+    {
+      "id": "RYZE/device-performance-split",
+      "category": "analytics-reporting",
+      "description": "Device performance splits"
+    },
+    {
+      "id": "RYZE/e2e-seo-assistant",
+      "category": "seo-technical",
+      "description": "End-to-end SEO assistant"
+    },
+    {
+      "id": "RYZE/email-sequence-writer",
+      "category": "aso-social",
+      "description": "Write email sequences"
+    },
+    {
+      "id": "RYZE/frequency-cap-recommendations",
+      "category": "paid-ads",
+      "description": "Frequency cap recommendations"
+    },
+    {
+      "id": "RYZE/geo-performance-analysis",
+      "category": "local-ecommerce-intl",
+      "description": "Geographic performance analysis"
+    },
+    {
+      "id": "RYZE/google-ads-audit",
+      "category": "paid-ads",
+      "description": "Google Ads account audit"
+    },
+    {
+      "id": "RYZE/icp-research-assistant",
+      "category": "strategy-growth",
+      "description": "Ideal customer profile research"
+    },
+    {
+      "id": "RYZE/keyword-cannibalization-check",
+      "category": "seo-technical",
+      "description": "Keyword cannibalization check"
+    },
+    {
+      "id": "RYZE/landing-page-audit",
+      "category": "seo-technical",
+      "description": "Landing page audit"
+    },
+    {
+      "id": "RYZE/landing-page-audit-39",
+      "category": "seo-technical",
+      "description": "Landing page audit (variant; possible duplicate)"
+    },
+    {
+      "id": "RYZE/linkedin-ads-audit",
+      "category": "paid-ads",
+      "description": "LinkedIn Ads audit"
+    },
+    {
+      "id": "RYZE/meta-ads-audit",
+      "category": "paid-ads",
+      "description": "Meta Ads audit"
+    },
+    {
+      "id": "RYZE/pacing-monitor",
+      "category": "paid-ads",
+      "description": "Budget pacing monitor"
+    },
+    {
+      "id": "RYZE/performance-benchmarking",
+      "category": "analytics-reporting",
+      "description": "Performance benchmarking"
+    },
+    {
+      "id": "RYZE/programmatic-seo-builder",
+      "category": "content-blogging",
+      "description": "Build programmatic SEO pages"
+    },
+    {
+      "id": "RYZE/programmatic-seo-playbook",
+      "category": "content-blogging",
+      "description": "Programmatic SEO playbook"
+    },
+    {
+      "id": "RYZE/quality-score-breakdown",
+      "category": "paid-ads",
+      "description": "Quality Score breakdown"
+    },
+    {
+      "id": "RYZE/reddit-ads-audit",
+      "category": "paid-ads",
+      "description": "Reddit Ads audit"
+    },
+    {
+      "id": "RYZE/retargeting-window-analysis",
+      "category": "paid-ads",
+      "description": "Retargeting window analysis"
+    },
+    {
+      "id": "RYZE/roas-forecasting",
+      "category": "paid-ads",
+      "description": "ROAS forecasting"
+    },
+    {
+      "id": "RYZE/search-term-mining",
+      "category": "keywords-serp",
+      "description": "Mine search-term reports"
+    },
+    {
+      "id": "RYZE/utm-tracking-generator",
+      "category": "analytics-reporting",
+      "description": "Generate UTM-tracked URLs"
+    },
+    {
+      "id": "RYZE/wasted-spend-finder",
+      "category": "paid-ads",
+      "description": "Find wasted ad spend"
+    },
+    {
+      "id": "RYZE/weekly-account-summary",
+      "category": "analytics-reporting",
+      "description": "Weekly ad account summary"
+    },
+    {
+      "id": "AMC/market-ads",
+      "category": "paid-ads",
+      "description": "Ad campaign creation"
+    },
+    {
+      "id": "AMC/market-audit",
+      "category": "seo-technical",
+      "description": "Five parallel analyses (content/conversion/competitive/tech-SEO/strategy) roll up to a graded MARKETING-AUDIT.md",
+      "verified": true,
+      "verified_at": "2026-11-15"
+    },
+    {
+      "id": "AMC/market-brand",
+      "category": "strategy-growth",
+      "description": "Brand development"
+    },
+    {
+      "id": "AMC/market-competitors",
+      "category": "keywords-serp",
+      "description": "Competitive analysis"
+    },
+    {
+      "id": "AMC/market-copy",
+      "category": "copy-cro",
+      "description": "Marketing copy"
+    },
+    {
+      "id": "AMC/market-emails",
+      "category": "aso-social",
+      "description": "Email campaigns"
+    },
+    {
+      "id": "AMC/market-funnel",
+      "category": "strategy-growth",
+      "description": "Funnel design"
+    },
+    {
+      "id": "AMC/market-landing",
+      "category": "copy-cro",
+      "description": "Landing page creation"
+    },
+    {
+      "id": "AMC/market-launch",
+      "category": "strategy-growth",
+      "description": "Launch planning"
+    },
+    {
+      "id": "AMC/market-proposal",
+      "category": "strategy-growth",
+      "description": "Client proposals"
+    },
+    {
+      "id": "AMC/market-report",
+      "category": "analytics-reporting",
+      "description": "Marketing reports"
+    },
+    {
+      "id": "AMC/market-report-pdf",
+      "category": "analytics-reporting",
+      "description": "PDF marketing reports"
+    },
+    {
+      "id": "AMC/market-seo",
+      "category": "seo-technical",
+      "description": "SEO workflows"
+    },
+    {
+      "id": "AMC/market-social",
+      "category": "aso-social",
+      "description": "Social media marketing"
+    },
+    {
+      "id": "WDL/one-page-marketing",
+      "category": "strategy-growth",
+      "description": "Allan Dib's 1-Page Marketing Plan 3x3 grid with scoring diagnostics and templates; fully self-contained",
+      "verified": true,
+      "verified_at": "2026-11-15"
+    },
+    {
+      "id": "WDL/scorecard-marketing",
+      "category": "strategy-growth",
+      "description": "Scorecard marketing framework"
+    },
+    {
+      "id": "WDL/storybrand-messaging",
+      "category": "strategy-growth",
+      "description": "StoryBrand messaging framework"
+    },
+    {
+      "id": "WDL/contagious",
+      "category": "strategy-growth",
+      "description": "'Contagious' virality framework"
+    },
+    {
+      "id": "WDL/made-to-stick",
+      "category": "strategy-growth",
+      "description": "'Made to Stick' messaging framework"
+    },
+    {
+      "id": "WDL/influence-psychology",
+      "category": "strategy-growth",
+      "description": "Influence and persuasion principles"
+    },
+    {
+      "id": "WDL/jobs-to-be-done",
+      "category": "strategy-growth",
+      "description": "Jobs-to-be-Done framework"
+    },
+    {
+      "id": "WDL/crossing-the-chasm",
+      "category": "strategy-growth",
+      "description": "'Crossing the Chasm' GTM framework"
+    },
+    {
+      "id": "WDL/blue-ocean-strategy",
+      "category": "strategy-growth",
+      "description": "'Blue Ocean Strategy' framework"
+    },
+    {
+      "id": "WDL/good-strategy-bad-strategy",
+      "category": "strategy-growth",
+      "description": "'Good Strategy Bad Strategy' framework"
+    },
+    {
+      "id": "WDL/hundred-million-offers",
+      "category": "strategy-growth",
+      "description": "$100M Offers framework"
+    },
+    {
+      "id": "WDL/predictable-revenue",
+      "category": "strategy-growth",
+      "description": "'Predictable Revenue' sales framework"
+    },
+    {
+      "id": "WDL/lean-analytics",
+      "category": "analytics-reporting",
+      "description": "'Lean Analytics' framework"
+    },
+    {
+      "id": "WDL/conversion-optimization",
+      "category": "copy-cro",
+      "description": "Conversion optimization research"
+    },
+    {
+      "id": "WDL/cro-methodology",
+      "category": "copy-cro",
+      "description": "CRO methodology"
+    },
+    {
+      "id": "WDL/improve-retention",
+      "category": "strategy-growth",
+      "description": "Retention improvement playbooks"
+    },
+    {
+      "id": "WDL/hooked-ux",
+      "category": "strategy-growth",
+      "description": "'Hooked' habit-forming framework"
+    },
+    {
+      "id": "WDL/drive-motivation",
+      "category": "strategy-growth",
+      "description": "Motivation drivers (TBC)"
+    },
+    {
+      "id": "WDL/monetizing-innovation",
+      "category": "strategy-growth",
+      "description": "Monetizing Innovation pricing framework"
+    },
+    {
+      "id": "WDL/obviously-awesome",
+      "category": "strategy-growth",
+      "description": "'Obviously Awesome' positioning framework"
+    },
+    {
+      "id": "WDL/traction-eos",
+      "category": "strategy-growth",
+      "description": "Traction / EOS operating framework"
+    },
+    {
+      "id": "WDL/cold-start-problem",
+      "category": "strategy-growth",
+      "description": "'Cold Start Problem' network-effects framework"
+    },
+    {
+      "id": "WDL/mom-test",
+      "category": "strategy-growth",
+      "description": "'The Mom Test' customer interviews"
+    },
+    {
+      "id": "WDL/negotiation",
+      "category": "strategy-growth",
+      "description": "Negotiation frameworks"
+    },
+    {
+      "id": "WDL/continuous-discovery",
+      "category": "strategy-growth",
+      "description": "Continuous discovery habits"
+    },
+    {
+      "id": "GSE/entry",
+      "category": "strategy-growth",
+      "description": "Collection entry point (coarse)"
+    },
+    {
+      "id": "GSE/marketing",
+      "category": "strategy-growth",
+      "description": "Growth/GTM collection (coarse; sub-skills TBD)"
+    },
+    {
+      "id": "GSE/shared",
+      "category": "strategy-growth",
+      "description": "Shared helpers (coarse)"
+    },
+    {
+      "id": "GSE/video",
+      "category": "content-blogging",
+      "description": "Video marketing collection (coarse)"
+    },
+    {
+      "id": "GEO1/geo-seo-claude",
+      "category": "geo-aeo",
+      "description": "GEO-first optimization: citability scoring, crawler analysis (whole repo)"
+    },
+    {
+      "id": "GTME/gtm-engineer-skills",
+      "category": "geo-aeo",
+      "description": "AEO/GEO scoring: 16 checks across 6 dimensions (whole repo)"
+    },
+    {
+      "id": "GEO2/geo-optimizer-skill",
+      "category": "geo-aeo",
+      "description": "Detect AI citations in ChatGPT/Perplexity/Gemini/AIO; GeoReady engine (whole repo)"
+    },
+    {
+      "id": "ASEO/agentic-seo-skill",
+      "category": "seo-technical",
+      "description": "SEO analysis: 16 sub-skills, 10 agents, 88 scripts (whole repo)"
+    },
+    {
+      "id": "FYSA/fire-your-seo-agency",
+      "category": "seo-technical",
+      "description": "Self-service SEO/AEO/GEO audit (whole repo)"
+    },
+    {
+      "id": "BLOG/claude-blog",
+      "category": "content-blogging",
+      "description": "Blog writing pipeline: research, draft, review gates (whole repo)"
+    },
+    {
+      "id": "ASO1/aso-skills",
+      "category": "aso-social",
+      "description": "ASO: keywords, metadata, competitor analysis (whole repo)"
+    },
+    {
+      "id": "IG/instagram-skills",
+      "category": "aso-social",
+      "description": "Instagram captions, carousels, hashtag strategy (whole repo)"
+    }
+  ]
+}
