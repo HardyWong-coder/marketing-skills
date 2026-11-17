@@ -6,10 +6,10 @@
     "stars_snapshot": "2026-11-15",
     "notes": "Descriptions are inferred from skill folder names and are pending manual review — every entry has status 'unverified'. 'stars' and 'license' refer to the SOURCE REPOSITORY, not to individual skills. Entries from unlicensed (null) repositories are excluded from promotion until upstream licenses are clarified.",
     "counts": {
-      "skills": 252,
+      "skills": 281,
       "sources": 16,
       "categories": 11,
-      "verified": 41
+      "verified": 43
     },
     "verification": "Entries with verified:true were manually checked against the upstream SKILL.md on the date in verified_at. Entries from unlicensed sources (ILY, RYZE) never get verified:true until upstream licenses land."
   },
@@ -68,8 +68,8 @@
       "url": "https://github.com/gooseworks-ai/goose-skills",
       "stars": 1320,
       "license": "MIT",
-      "upstream_skills": null,
-      "note": "Structured index skills-index.json (v1.4.0, 2026-10-25) enumerates the real set: playbooks/capabilities/composites across ads, social, lead-gen domains; 33+ active visible, 210 retired recorded. The 4 catalogued entries are coarse top-level dirs — full enumeration pending"
+      "upstream_skills": 181,
+      "note": "Curated cut of skills-index.json v1.4.0: 15 playbooks + 13 composites + 5 lead-gen/foundation. Excluded: 6 gooseworks-internal entry points, 3 design skills, ~70 playbook atoms (internal sub-steps), ~40 ad-render style presets, monitoring. 210 retired skills recorded upstream. Read 2026-11-16"
     },
     "GEO1": {
       "repo": "zubair-trabzada/geo-seo-claude",
@@ -1445,26 +1445,6 @@
       "description": "Continuous discovery habits"
     },
     {
-      "id": "GSE/entry",
-      "category": "strategy-growth",
-      "description": "Collection entry point (coarse)"
-    },
-    {
-      "id": "GSE/marketing",
-      "category": "strategy-growth",
-      "description": "Growth/GTM collection (coarse; sub-skills TBD)"
-    },
-    {
-      "id": "GSE/shared",
-      "category": "strategy-growth",
-      "description": "Shared helpers (coarse)"
-    },
-    {
-      "id": "GSE/video",
-      "category": "content-blogging",
-      "description": "Video marketing collection (coarse)"
-    },
-    {
       "id": "GEO2/geo-optimizer-skill",
       "category": "geo-aeo",
       "description": "Python CLI `geo` (on PyPI): audits AI-search visibility 0-100, generates fixes for robots.txt, llms.txt, JSON-LD and citability; core needs no API keys",
@@ -1477,12 +1457,25 @@
     {
       "id": "ASEO/agentic-seo-skill",
       "category": "seo-technical",
-      "description": "SEO analysis: 16 sub-skills, 10 agents, 88 scripts (whole repo)"
+      "description": "Deterministic LLM-first SEO audits for sites, blog posts and GitHub repos; routes to 16 sub-skills with Python evidence scripts; FULL-AUDIT-REPORT.md",
+      "api": [
+        "pagespeed-insights (keyless)",
+        "github-token (repo audits)",
+        "gsc (optional)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-17"
     },
     {
       "id": "FYSA/fire-your-seo-agency",
       "category": "seo-technical",
-      "description": "Self-service SEO/AEO/GEO audit (whole repo)"
+      "description": "Self-run diagnose-implement-measure across 5 lanes (SEO/AEO/GEO/LLMO/Naver NEO) + blog ops; goal: become a citable primary source; curl-based, no paid APIs",
+      "api": [
+        "gsc (free account)",
+        "naver-search-advisor (free account)"
+      ],
+      "verified": true,
+      "verified_at": "2026-11-17"
     },
     {
       "id": "BLOG/claude-blog",
@@ -1633,6 +1626,171 @@
       "id": "GEO1/geo-prospect",
       "category": "strategy-growth",
       "description": "GEO prospecting"
+    },
+    {
+      "id": "GSE/analyze-performance",
+      "category": "analytics-reporting",
+      "description": "Weekly performance read across every channel we run: what worked, why, and what to make next, judged on the business's r"
+    },
+    {
+      "id": "GSE/email-lifecycle",
+      "category": "aso-social",
+      "description": "Lifecycle email, SMS and push: audits the list and deliverability, then writes the flows this kind of business needs fir"
+    },
+    {
+      "id": "GSE/make-content",
+      "category": "content-blogging",
+      "description": "Writes marketing content: articles, single posts, newsletters, scripts and repurposed cuts, each with an edit note and a"
+    },
+    {
+      "id": "GSE/make-static-ads",
+      "category": "paid-ads",
+      "description": "Make new static image ads, a fresh batch, more ads, a winner's variations, copy variants or a rejected ad fix. Reads the"
+    },
+    {
+      "id": "GSE/meta-ad-manager",
+      "category": "paid-ads",
+      "description": "Front door and loop owner of a Meta (Facebook/Instagram) ad harness. Reads the brand's ads/ docs, works out which campai"
+    },
+    {
+      "id": "GSE/plan-campaign",
+      "category": "strategy-growth",
+      "description": "Campaign planner: turns a product, offer, goal, budget and date into a plan the marketer can approve and a designer can "
+    },
+    {
+      "id": "GSE/research-audience",
+      "category": "strategy-growth",
+      "description": "Audience research: who the buyers are, in their own words, where they gather and how to reach them — plus named prospect"
+    },
+    {
+      "id": "GSE/research-competitors",
+      "category": "keywords-serp",
+      "description": "Competitor research: what every main rival is running, launching, charging and saying now, what works for them, and what"
+    },
+    {
+      "id": "GSE/research-market",
+      "category": "strategy-growth",
+      "description": "Market research and brand watch: which market the brand is in, how big the reachable part is, what's changing, how buyer"
+    },
+    {
+      "id": "GSE/run-organic-social",
+      "category": "aso-social",
+      "description": "Runs a brand's organic social: how each platform works now, a strategy per platform and two weeks of posts in the brand'"
+    },
+    {
+      "id": "GSE/run-paid-campaigns",
+      "category": "paid-ads",
+      "description": "Runs the paid leg of an approved plan: checks tracking, pages and stock before money moves, then stages one weekly propo"
+    },
+    {
+      "id": "GSE/video-production-harness",
+      "category": "content-blogging",
+      "description": "Full video production sequence with script review, actual ingredient choices, controlled generation, editing, evidence-b"
+    },
+    {
+      "id": "GSE/where-to-start",
+      "category": "strategy-growth",
+      "description": "First-move advice for a broad growth or marketing ask with no job named: looks at what GooseWorks already knows and at t"
+    },
+    {
+      "id": "GSE/work-with-creators",
+      "category": "aso-social",
+      "description": "Real creators and influencers, researched, priced and briefed. Use when the marketer says \"find influencers\", \"which cre"
+    },
+    {
+      "id": "GSE/write-outreach",
+      "category": "aso-social",
+      "description": "Cold outreach a person sends to business buyers: email and LinkedIn sequences, a first line per prospect, reply and obje"
+    },
+    {
+      "id": "GSE/ad-angle-miner",
+      "category": "paid-ads",
+      "description": "Research supported advertising promises from a specific buyer's context, current product facts, customer language and ob"
+    },
+    {
+      "id": "GSE/ad-campaign-analyzer",
+      "category": "analytics-reporting",
+      "description": "Analyze ad campaign performance data (Google, Meta, LinkedIn) to identify what's working, what's wasting budget, and spe"
+    },
+    {
+      "id": "GSE/ad-lead-quality-analyzer",
+      "category": "analytics-reporting",
+      "description": "For paid lead-gen and participant-recruitment ads, replaces vanity CPA with true CAC per qualified lead by joining ad-pl"
+    },
+    {
+      "id": "GSE/ad-management-intake",
+      "category": "paid-ads",
+      "description": "The intake stage of a Meta ad harness. Researches the brand first, states what it assumes, and asks only what it cannot "
+    },
+    {
+      "id": "GSE/ads-north-star-strategy",
+      "category": "paid-ads",
+      "description": "Turn a brand's facts, a campaign brief and the product into a one-minute Meta ad strategy with its reasoning — goal, aud"
+    },
+    {
+      "id": "GSE/animate-image",
+      "category": "content-blogging",
+      "description": "Animate an existing product image or static ad into a short branded video using the GooseWorks Animate Images workflow, "
+    },
+    {
+      "id": "GSE/brand-research",
+      "category": "strategy-growth",
+      "description": "Research a company or brand from its website and produce a reusable Brand Core covering products, audience, competitors,"
+    },
+    {
+      "id": "GSE/comment-mining",
+      "category": "aso-social",
+      "description": "Mine comments and replies on social posts, videos, and ads for recurring customer language, questions, objections, desir"
+    },
+    {
+      "id": "GSE/competitor-ad-intelligence",
+      "category": "keywords-serp",
+      "description": "Scrape competitor ads from Meta, TikTok, Google, and LinkedIn ad libraries, analyze creative patterns (hooks, formats, C"
+    },
+    {
+      "id": "GSE/launch-meta-ad-campaign",
+      "category": "paid-ads",
+      "description": "Take someone from a business goal to a verified, paused-then-live Meta/Facebook/Instagram campaign without making them l"
+    },
+    {
+      "id": "GSE/meta-ad-policy-checker",
+      "category": "paid-ads",
+      "description": "Pre-flight policy check for Meta ads. Takes ad copy plus advertiser context, resolves and fetches the relevant Meta tran"
+    },
+    {
+      "id": "GSE/meta-ads-analyzer",
+      "category": "analytics-reporting",
+      "description": "Diagnose Meta Ads campaign performance and account gaps using Meta's actual system mechanics — including customer-journe"
+    },
+    {
+      "id": "GSE/remix-graphic-ad-from-reference",
+      "category": "paid-ads",
+      "description": "Recreate a static graphic ad (Pinterest pin, IG/FB feed image, poster) from a reference image, swapping in a new brand's"
+    },
+    {
+      "id": "GSE/company-contact-finder",
+      "category": "strategy-growth",
+      "description": "Find decision-makers at a specific company using Fiber, Crustdata and PDL people search inside the GooseWorks coworker. "
+    },
+    {
+      "id": "GSE/job-posting-intent",
+      "category": "strategy-growth",
+      "description": "Detect buying intent from job postings. When a company posts a job in your problem area, they've allocated budget and ar"
+    },
+    {
+      "id": "GSE/lead-qualification",
+      "category": "strategy-growth",
+      "description": "Lead qualification engine with conversational intake. Asks structured questions to understand your qualification criteri"
+    },
+    {
+      "id": "GSE/marketing-data-access",
+      "category": "strategy-growth",
+      "description": "How to get live public data (ads libraries, social posts and comments, search results, creator profiles), business ident"
+    },
+    {
+      "id": "GSE/marketing-guide",
+      "category": "strategy-growth",
+      "description": "How every GooseWorks marketing playbook runs: connecting, picking the brand, where files go, the shared claims, money, r"
     }
   ]
 }

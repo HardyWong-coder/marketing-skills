@@ -42,8 +42,8 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 |-------|-------------|
 | [market-audit](https://github.com/zubair-trabzada/ai-marketing-claude/tree/main/skills/market-audit) | ✅ Five parallel analyses (content/conversion/competitive/tech-SEO/strategy) roll up to a graded MARKETING-AUDIT.md |
 | [market-seo](https://github.com/zubair-trabzada/ai-marketing-claude/tree/main/skills/market-seo) | SEO workflows |
-| [agentic-seo-skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill/tree/main/skills/agentic-seo-skill) | SEO analysis: 16 sub-skills, 10 agents, 88 scripts (whole repo) |
-| [fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency/tree/main/skills/fire-your-seo-agency) | Self-service SEO/AEO/GEO audit (whole repo) |
+| [agentic-seo-skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill/tree/main/skills/agentic-seo-skill) | ✅ Deterministic LLM-first SEO audits for sites, blog posts and GitHub repos; routes to 16 sub-skills with Python evidence scripts; FULL-AUDIT-REPORT.md · needs pagespeed-insights (keyless), github-token (repo audits), gsc (optional) |
+| [fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency/tree/main/skills/fire-your-seo-agency) | ✅ Self-run diagnose-implement-measure across 5 lanes (SEO/AEO/GEO/LLMO/Naver NEO) + blog ops; goal: become a citable primary source; curl-based, no paid APIs · needs gsc (free account), naver-search-advisor (free account) |
 | [seo/awesome-tools](https://github.com/Illyism/seo-skills/tree/main/seo/awesome-tools) | Curated SEO tooling list |
 | [seo/blitz-seo](https://github.com/Illyism/seo-skills/tree/main/seo/blitz-seo) | Rapid SEO sprint |
 | [seo/domain-migration](https://github.com/Illyism/seo-skills/tree/main/seo/domain-migration) | Domain migration playbook |
@@ -74,11 +74,13 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 
 ## 2. Keywords & SERP Data
 
-23 skills. ✅ = description verified against the upstream `SKILL.md`.
+25 skills. ✅ = description verified against the upstream `SKILL.md`.
 
 | Skill | Description |
 |-------|-------------|
 | [market-competitors](https://github.com/zubair-trabzada/ai-marketing-claude/tree/main/skills/market-competitors) | Competitive analysis |
+| [competitor-ad-intelligence](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/competitor-ad-intelligence) | Scrape competitor ads from Meta, TikTok, Google, and LinkedIn ad libraries, analyze creative patterns (hooks, formats, C |
+| [research-competitors](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/research-competitors) | Competitor research: what every main rival is running, launching, charging and saying now, what works for them, and what |
 | [reddit-opportunity-research](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/reddit-opportunity-research) | Reddit opportunity research |
 | [research-keywords](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/research-keywords) | Keyword research |
 | [seo/ahrefs-research](https://github.com/Illyism/seo-skills/tree/main/seo/ahrefs-research) | Ahrefs data workflows · needs ahrefs |
@@ -140,12 +142,14 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 
 ## 4. Content & Blogging
 
-25 skills. ✅ = description verified against the upstream `SKILL.md`.
+27 skills. ✅ = description verified against the upstream `SKILL.md`.
 
 | Skill | Description |
 |-------|-------------|
 | [claude-blog](https://github.com/AgriciDaniel/claude-blog/tree/main/skills/claude-blog) | Blog writing pipeline: research, draft, review gates (whole repo) |
-| [video](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/video) | Video marketing collection (coarse) |
+| [animate-image](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/animate-image) | Animate an existing product image or static ad into a short branded video using the GooseWorks Animate Images workflow,  |
+| [make-content](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/make-content) | Writes marketing content: articles, single posts, newsletters, scripts and repurposed cuts, each with an edit note and a |
+| [video-production-harness](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/video-production-harness) | Full video production sequence with script review, actual ingredient choices, controlled generation, editing, evidence-b |
 | [audit-content](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/audit-content) | Content audit |
 | [content/intro](https://github.com/Illyism/seo-skills/tree/main/content/intro) | Content fundamentals (TBC) |
 | [content/scribiz](https://github.com/Illyism/seo-skills/tree/main/content/scribiz) | TBC |
@@ -225,13 +229,18 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 
 ## 8. ASO, Social & Email
 
-14 skills. ✅ = description verified against the upstream `SKILL.md`.
+19 skills. ✅ = description verified against the upstream `SKILL.md`.
 
 | Skill | Description |
 |-------|-------------|
 | [market-emails](https://github.com/zubair-trabzada/ai-marketing-claude/tree/main/skills/market-emails) | Email campaigns |
 | [market-social](https://github.com/zubair-trabzada/ai-marketing-claude/tree/main/skills/market-social) | Social media marketing |
 | [aso-skills](https://github.com/appeeky/aso-skills/tree/main/skills/aso-skills) | ASO: keywords, metadata, competitor analysis (whole repo) |
+| [comment-mining](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/comment-mining) | Mine comments and replies on social posts, videos, and ads for recurring customer language, questions, objections, desir |
+| [email-lifecycle](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/email-lifecycle) | Lifecycle email, SMS and push: audits the list and deliverability, then writes the flows this kind of business needs fir |
+| [run-organic-social](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/run-organic-social) | Runs a brand's organic social: how each platform works now, a strategy per platform and two weeks of posts in the brand' |
+| [work-with-creators](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/work-with-creators) | Real creators and influencers, researched, priced and briefed. Use when the marketer says "find influencers", "which cre |
+| [write-outreach](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/write-outreach) | Cold outreach a person sends to business buyers: email and LinkedIn sequences, a first line per prospect, reply and obje |
 | [instagram-skills](https://github.com/sergebulaev/instagram-skills/tree/main/skills/instagram-skills) | Instagram captions, carousels, hashtag strategy (whole repo) |
 | [marketing/parasite-and-pr](https://github.com/Illyism/seo-skills/tree/main/marketing/parasite-and-pr) | Parasite SEO and PR tactics |
 | [aso](https://github.com/coreyhaines31/marketingskills/tree/main/skills/aso) | App Store Optimization |
@@ -246,7 +255,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 
 ## 9. Analytics & Reporting
 
-15 skills. ✅ = description verified against the upstream `SKILL.md`.
+19 skills. ✅ = description verified against the upstream `SKILL.md`.
 
 | Skill | Description |
 |-------|-------------|
@@ -254,6 +263,10 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [market-report-pdf](https://github.com/zubair-trabzada/ai-marketing-claude/tree/main/skills/market-report-pdf) | PDF marketing reports |
 | [geo-report](https://github.com/zubair-trabzada/geo-seo-claude/tree/main/skills/geo-report) | GEO report generation |
 | [geo-report-pdf](https://github.com/zubair-trabzada/geo-seo-claude/tree/main/skills/geo-report-pdf) | PDF GEO report |
+| [ad-campaign-analyzer](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/ad-campaign-analyzer) | Analyze ad campaign performance data (Google, Meta, LinkedIn) to identify what's working, what's wasting budget, and spe |
+| [ad-lead-quality-analyzer](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/ad-lead-quality-analyzer) | For paid lead-gen and participant-recruitment ads, replaces vanity CPA with true CAC per qualified lead by joining ad-pl |
+| [analyze-performance](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/analyze-performance) | Weekly performance read across every channel we run: what worked, why, and what to make next, judged on the business's r |
+| [meta-ads-analyzer](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/meta-ads-analyzer) | Diagnose Meta Ads campaign performance and account gaps using Meta's actual system mechanics — including customer-journe |
 | [analytics](https://github.com/kostja94/marketing-skills/tree/main/skills/analytics) | Analytics workflows |
 | [analytics](https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics) | Marketing analytics workflows |
 | [anomaly-detection](https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/anomaly-detection) | Detect metric anomalies |
@@ -268,11 +281,20 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 
 ## 10. Paid Advertising
 
-27 skills. ✅ = description verified against the upstream `SKILL.md`.
+36 skills. ✅ = description verified against the upstream `SKILL.md`.
 
 | Skill | Description |
 |-------|-------------|
 | [market-ads](https://github.com/zubair-trabzada/ai-marketing-claude/tree/main/skills/market-ads) | Ad campaign creation |
+| [ad-angle-miner](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/ad-angle-miner) | Research supported advertising promises from a specific buyer's context, current product facts, customer language and ob |
+| [ad-management-intake](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/ad-management-intake) | The intake stage of a Meta ad harness. Researches the brand first, states what it assumes, and asks only what it cannot  |
+| [ads-north-star-strategy](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/ads-north-star-strategy) | Turn a brand's facts, a campaign brief and the product into a one-minute Meta ad strategy with its reasoning — goal, aud |
+| [launch-meta-ad-campaign](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/launch-meta-ad-campaign) | Take someone from a business goal to a verified, paused-then-live Meta/Facebook/Instagram campaign without making them l |
+| [make-static-ads](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/make-static-ads) | Make new static image ads, a fresh batch, more ads, a winner's variations, copy variants or a rejected ad fix. Reads the |
+| [meta-ad-manager](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/meta-ad-manager) | Front door and loop owner of a Meta (Facebook/Instagram) ad harness. Reads the brand's ads/ docs, works out which campai |
+| [meta-ad-policy-checker](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/meta-ad-policy-checker) | Pre-flight policy check for Meta ads. Takes ad copy plus advertiser context, resolves and fetches the relevant Meta tran |
+| [remix-graphic-ad-from-reference](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/remix-graphic-ad-from-reference) | Recreate a static graphic ad (Pinterest pin, IG/FB feed image, poster) from a reference image, swapping in a new brand's |
+| [run-paid-campaigns](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/run-paid-campaigns) | Runs the paid leg of an approved plan: checks tracking, pages and stock before money moves, then stages one weekly propo |
 | [paid-ads](https://github.com/kostja94/marketing-skills/tree/main/skills/paid-ads) | Paid advertising |
 | [ad-creative](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative) | Ad creative development |
 | [ads](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads) | General paid-ads workflow |
@@ -302,7 +324,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 
 ## 11. Strategy & Growth Frameworks
 
-56 skills. ✅ = description verified against the upstream `SKILL.md`.
+63 skills. ✅ = description verified against the upstream `SKILL.md`.
 
 | Skill | Description |
 |-------|-------------|
@@ -312,9 +334,16 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [market-proposal](https://github.com/zubair-trabzada/ai-marketing-claude/tree/main/skills/market-proposal) | Client proposals |
 | [geo-proposal](https://github.com/zubair-trabzada/geo-seo-claude/tree/main/skills/geo-proposal) | GEO client proposals |
 | [geo-prospect](https://github.com/zubair-trabzada/geo-seo-claude/tree/main/skills/geo-prospect) | GEO prospecting |
-| [entry](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/entry) | Collection entry point (coarse) |
-| [marketing](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/marketing) | Growth/GTM collection (coarse; sub-skills TBD) |
-| [shared](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/shared) | Shared helpers (coarse) |
+| [brand-research](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/brand-research) | Research a company or brand from its website and produce a reusable Brand Core covering products, audience, competitors, |
+| [company-contact-finder](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/company-contact-finder) | Find decision-makers at a specific company using Fiber, Crustdata and PDL people search inside the GooseWorks coworker.  |
+| [job-posting-intent](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/job-posting-intent) | Detect buying intent from job postings. When a company posts a job in your problem area, they've allocated budget and ar |
+| [lead-qualification](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/lead-qualification) | Lead qualification engine with conversational intake. Asks structured questions to understand your qualification criteri |
+| [marketing-data-access](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/marketing-data-access) | How to get live public data (ads libraries, social posts and comments, search results, creator profiles), business ident |
+| [marketing-guide](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/marketing-guide) | How every GooseWorks marketing playbook runs: connecting, picking the brand, where files go, the shared claims, money, r |
+| [plan-campaign](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/plan-campaign) | Campaign planner: turns a product, offer, goal, budget and date into a plan the marketer can approve and a designer can  |
+| [research-audience](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/research-audience) | Audience research: who the buyers are, in their own words, where they gather and how to reach them — plus named prospect |
+| [research-market](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/research-market) | Market research and brand watch: which market the brand is in, how big the reachable part is, what's changing, how buyer |
+| [where-to-start](https://github.com/gooseworks-ai/goose-skills/tree/main/skills/where-to-start) | First-move advice for a broad growth or marketing ask with no job named: looks at what GooseWorks already knows and at t |
 | [research-brand](https://github.com/onvoyage-ai/gtm-engineer-skills/tree/main/skills/research-brand) | Brand research |
 | [marketing/customer-journey](https://github.com/Illyism/seo-skills/tree/main/marketing/customer-journey) | Customer journey mapping |
 | [marketing/diff-marketing](https://github.com/Illyism/seo-skills/tree/main/marketing/diff-marketing) | Differentiated marketing (TBC) |
@@ -364,6 +393,7 @@ machine-readable catalog lives in [`skills.json`](skills.json).
 | [traction-eos](https://github.com/wondelai/skills/tree/main/traction-eos) | Traction / EOS operating framework |
 
 <!-- END:CATEGORIES -->
+
 
 
 
